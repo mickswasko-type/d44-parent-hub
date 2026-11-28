@@ -2,52 +2,8 @@
   "sourceId": "pv-calendar",
   "sourceName": "Park View Elementary Calendar",
   "sourceUrl": "https://pv.sd44.org/",
-  "lastChecked": "2026-11-27T18:58:55.666Z",
+  "lastChecked": "2026-11-28T17:32:34.705Z",
   "events": [
-    {
-      "id": "pv-calendar-ce6d0e4cea1c",
-      "title": "Panther Success Squad",
-      "description": null,
-      "startDate": "2026-10-28T20:15:00.000Z",
-      "endDate": "2026-10-28T21:35:00.000Z",
-      "allDay": false,
-      "location": null,
-      "schoolIds": [
-        "pv"
-      ],
-      "category": "event",
-      "needsAction": false,
-      "sourceId": "pv-calendar",
-      "sourceName": "Park View Elementary Calendar",
-      "sourceUrl": "https://pv.sd44.org/",
-      "sourceType": "ics",
-      "importedAt": "2026-09-28T17:39:27.415Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
-    {
-      "id": "pv-calendar-5363664c6623",
-      "title": "RRW - Career Day",
-      "description": null,
-      "startDate": "2026-10-29",
-      "endDate": "2026-10-29",
-      "allDay": true,
-      "location": null,
-      "schoolIds": [
-        "pv"
-      ],
-      "category": "event",
-      "needsAction": false,
-      "sourceId": "pv-calendar",
-      "sourceName": "Park View Elementary Calendar",
-      "sourceUrl": "https://pv.sd44.org/",
-      "sourceType": "ics",
-      "importedAt": "2026-10-17T12:58:29.499Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
     {
       "id": "pv-calendar-70f3bd82c8fd",
       "title": "Panther Success Squad",
