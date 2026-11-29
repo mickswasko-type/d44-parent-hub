@@ -2,52 +2,8 @@
   "sourceId": "d44-district",
   "sourceName": "District 44 Public Calendar",
   "sourceUrl": "https://www.sd44.org/resources/calendars",
-  "lastChecked": "2026-11-28T17:32:34.705Z",
+  "lastChecked": "2026-11-29T17:51:05.241Z",
   "events": [
-    {
-      "id": "d44-district-51660c003222",
-      "title": "Hammerschmidt PTA Trunk or Treat Event",
-      "description": null,
-      "startDate": "2026-10-29T22:30:00.000Z",
-      "endDate": "2026-10-30T00:30:00.000Z",
-      "allDay": false,
-      "location": null,
-      "schoolIds": [
-        "wh"
-      ],
-      "category": "pta",
-      "needsAction": false,
-      "sourceId": "d44-district",
-      "sourceName": "District 44 Public Calendar",
-      "sourceUrl": "https://www.sd44.org/resources/calendars",
-      "sourceType": "ics",
-      "importedAt": "2026-10-21T14:29:47.815Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
-    {
-      "id": "d44-district-272fc3a9963a",
-      "title": "Early Release Day",
-      "description": null,
-      "startDate": "2026-10-30",
-      "endDate": "2026-10-30",
-      "allDay": true,
-      "location": null,
-      "schoolIds": [
-        "district"
-      ],
-      "category": "early-dismissal",
-      "needsAction": false,
-      "sourceId": "d44-district",
-      "sourceName": "District 44 Public Calendar",
-      "sourceUrl": "https://www.sd44.org/resources/calendars",
-      "sourceType": "ics",
-      "importedAt": "2026-09-17T15:55:26.864Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
     {
       "id": "d44-district-1e97f09c6228",
       "title": "School Psychologist's Awareness Week",
