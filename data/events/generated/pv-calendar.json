@@ -2,7 +2,7 @@
   "sourceId": "pv-calendar",
   "sourceName": "Park View Elementary Calendar",
   "sourceUrl": "https://pv.sd44.org/",
-  "lastChecked": "2026-11-30T22:35:26.709Z",
+  "lastChecked": "2026-12-02T06:55:06.038Z",
   "events": [
     {
       "id": "pv-calendar-15e1984309d3",
@@ -995,12 +995,34 @@
       "actionDeadline": null
     },
     {
-      "id": "pv-calendar-3eb04e450c47",
+      "id": "pv-calendar-15c945ba33bf",
+      "title": "Holiday Shop - Preview Day",
+      "description": null,
+      "startDate": "2026-12-11",
+      "endDate": "2026-12-11",
+      "allDay": true,
+      "location": null,
+      "schoolIds": [
+        "pv"
+      ],
+      "category": "holiday",
+      "needsAction": false,
+      "sourceId": "pv-calendar",
+      "sourceName": "Park View Elementary Calendar",
+      "sourceUrl": "https://pv.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-02T06:55:06.038Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "pv-calendar-c0ef715a301e",
       "title": "PTA's Holiday Shop",
       "description": null,
-      "startDate": "2026-12-12",
-      "endDate": "2026-12-12",
-      "allDay": true,
+      "startDate": "2026-12-12T16:00:00.000Z",
+      "endDate": "2026-12-12T18:00:00.000Z",
+      "allDay": false,
       "location": null,
       "schoolIds": [
         "pv"
@@ -1011,7 +1033,7 @@
       "sourceName": "Park View Elementary Calendar",
       "sourceUrl": "https://pv.sd44.org/",
       "sourceType": "ics",
-      "importedAt": "2026-09-17T15:55:26.864Z",
+      "importedAt": "2026-12-02T06:55:06.038Z",
       "manualOverride": false,
       "featured": false,
       "actionDeadline": null
@@ -2645,7 +2667,7 @@
       "actionDeadline": null
     },
     {
-      "id": "pv-calendar-877ef5ea1531",
+      "id": "pv-calendar-75be94a275d1",
       "title": "4th Grade Band & Orchestra Rehearsal",
       "description": null,
       "startDate": "2027-04-14T21:00:00.000Z",
@@ -2667,7 +2689,7 @@
       "actionDeadline": null
     },
     {
-      "id": "pv-calendar-75be94a275d1",
+      "id": "pv-calendar-877ef5ea1531",
       "title": "4th Grade Band & Orchestra Rehearsal",
       "description": null,
       "startDate": "2027-04-14T21:00:00.000Z",

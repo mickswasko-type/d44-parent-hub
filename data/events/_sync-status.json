@@ -1,13 +1,13 @@
 {
-  "ranAt": "2026-11-30T22:35:26.709Z",
+  "ranAt": "2026-12-02T06:55:06.038Z",
   "statuses": [
     {
       "sourceId": "d44-district",
       "sourceName": "District 44 Public Calendar",
       "ok": true,
       "empty": false,
-      "eventCount": 148,
-      "lastChecked": "2026-11-30T22:35:26.709Z",
+      "eventCount": 147,
+      "lastChecked": "2026-12-02T06:55:06.038Z",
       "error": null,
       "servingStaleData": false
     },
@@ -17,7 +17,7 @@
       "ok": true,
       "empty": false,
       "eventCount": 101,
-      "lastChecked": "2026-11-30T22:35:26.709Z",
+      "lastChecked": "2026-12-02T06:55:06.038Z",
       "error": null,
       "servingStaleData": false
     },
@@ -27,7 +27,7 @@
       "ok": true,
       "empty": true,
       "eventCount": 0,
-      "lastChecked": "2026-11-30T22:35:26.709Z",
+      "lastChecked": "2026-12-02T06:55:06.038Z",
       "error": null,
       "servingStaleData": false
     },
@@ -37,7 +37,7 @@
       "ok": true,
       "empty": false,
       "eventCount": 69,
-      "lastChecked": "2026-11-30T22:35:26.709Z",
+      "lastChecked": "2026-12-02T06:55:06.038Z",
       "error": null,
       "servingStaleData": false
     },
@@ -47,7 +47,7 @@
       "ok": true,
       "empty": false,
       "eventCount": 14,
-      "lastChecked": "2026-11-30T22:35:26.709Z",
+      "lastChecked": "2026-12-02T06:55:06.038Z",
       "error": null,
       "servingStaleData": false
     },
@@ -57,7 +57,7 @@
       "ok": true,
       "empty": false,
       "eventCount": 80,
-      "lastChecked": "2026-11-30T22:35:26.709Z",
+      "lastChecked": "2026-12-02T06:55:06.038Z",
       "error": null,
       "servingStaleData": false
     },
@@ -67,7 +67,7 @@
       "ok": true,
       "empty": false,
       "eventCount": 216,
-      "lastChecked": "2026-11-30T22:35:26.709Z",
+      "lastChecked": "2026-12-02T06:55:06.038Z",
       "error": null,
       "servingStaleData": false
     },
@@ -76,8 +76,8 @@
       "sourceName": "Park View Elementary Calendar",
       "ok": true,
       "empty": false,
-      "eventCount": 149,
-      "lastChecked": "2026-11-30T22:35:26.709Z",
+      "eventCount": 150,
+      "lastChecked": "2026-12-02T06:55:06.038Z",
       "error": null,
       "servingStaleData": false
     },
@@ -87,7 +87,7 @@
       "ok": true,
       "empty": false,
       "eventCount": 195,
-      "lastChecked": "2026-11-30T22:35:26.709Z",
+      "lastChecked": "2026-12-02T06:55:06.038Z",
       "error": null,
       "servingStaleData": false
     }
