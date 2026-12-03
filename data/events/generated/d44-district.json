@@ -2,30 +2,8 @@
   "sourceId": "d44-district",
   "sourceName": "District 44 Public Calendar",
   "sourceUrl": "https://www.sd44.org/resources/calendars",
-  "lastChecked": "2026-12-02T06:55:06.038Z",
+  "lastChecked": "2026-12-03T11:35:53.087Z",
   "events": [
-    {
-      "id": "d44-district-9742934d93fd",
-      "title": "No School- General Election Day",
-      "description": null,
-      "startDate": "2026-11-03",
-      "endDate": "2026-11-03",
-      "allDay": true,
-      "location": null,
-      "schoolIds": [
-        "district"
-      ],
-      "category": "no-school",
-      "needsAction": false,
-      "sourceId": "d44-district",
-      "sourceName": "District 44 Public Calendar",
-      "sourceUrl": "https://www.sd44.org/resources/calendars",
-      "sourceType": "ics",
-      "importedAt": "2026-09-17T15:55:26.864Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
     {
       "id": "d44-district-3dfe03ed8e37",
       "title": "Dia De Los Muertos, Day of the Dead Event",
