@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-03T11:35:53.087Z",
+  "ranAt": "2026-12-04T17:58:24.501Z",
   "statuses": [
     {
       "sourceId": "d44-district",
@@ -7,7 +7,7 @@
       "ok": true,
       "empty": false,
       "eventCount": 146,
-      "lastChecked": "2026-12-03T11:35:53.087Z",
+      "lastChecked": "2026-12-04T17:58:24.501Z",
       "error": null,
       "servingStaleData": false
     },
@@ -17,7 +17,7 @@
       "ok": true,
       "empty": false,
       "eventCount": 99,
-      "lastChecked": "2026-12-03T11:35:53.087Z",
+      "lastChecked": "2026-12-04T17:58:24.501Z",
       "error": null,
       "servingStaleData": false
     },
@@ -27,7 +27,7 @@
       "ok": true,
       "empty": true,
       "eventCount": 0,
-      "lastChecked": "2026-12-03T11:35:53.087Z",
+      "lastChecked": "2026-12-04T17:58:24.501Z",
       "error": null,
       "servingStaleData": false
     },
@@ -36,8 +36,8 @@
       "sourceName": "Hammerschmidt Elementary Calendar",
       "ok": true,
       "empty": false,
-      "eventCount": 68,
-      "lastChecked": "2026-12-03T11:35:53.087Z",
+      "eventCount": 67,
+      "lastChecked": "2026-12-04T17:58:24.501Z",
       "error": null,
       "servingStaleData": false
     },
@@ -47,7 +47,7 @@
       "ok": true,
       "empty": false,
       "eventCount": 13,
-      "lastChecked": "2026-12-03T11:35:53.087Z",
+      "lastChecked": "2026-12-04T17:58:24.501Z",
       "error": null,
       "servingStaleData": false
     },
@@ -57,7 +57,7 @@
       "ok": true,
       "empty": false,
       "eventCount": 79,
-      "lastChecked": "2026-12-03T11:35:53.087Z",
+      "lastChecked": "2026-12-04T17:58:24.501Z",
       "error": null,
       "servingStaleData": false
     },
@@ -66,8 +66,8 @@
       "sourceName": "Manor Hill Elementary Public Events",
       "ok": true,
       "empty": false,
-      "eventCount": 211,
-      "lastChecked": "2026-12-03T11:35:53.087Z",
+      "eventCount": 210,
+      "lastChecked": "2026-12-04T17:58:24.501Z",
       "error": null,
       "servingStaleData": false
     },
@@ -77,7 +77,7 @@
       "ok": true,
       "empty": false,
       "eventCount": 149,
-      "lastChecked": "2026-12-03T11:35:53.087Z",
+      "lastChecked": "2026-12-04T17:58:24.501Z",
       "error": null,
       "servingStaleData": false
     },
@@ -87,7 +87,7 @@
       "ok": true,
       "empty": false,
       "eventCount": 192,
-      "lastChecked": "2026-12-03T11:35:53.087Z",
+      "lastChecked": "2026-12-04T17:58:24.501Z",
       "error": null,
       "servingStaleData": false
     }
