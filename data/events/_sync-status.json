@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-04T17:58:24.501Z",
+  "ranAt": "2026-12-05T17:59:04.569Z",
   "statuses": [
     {
       "sourceId": "d44-district",
@@ -7,7 +7,7 @@
       "ok": true,
       "empty": false,
       "eventCount": 146,
-      "lastChecked": "2026-12-04T17:58:24.501Z",
+      "lastChecked": "2026-12-05T17:59:04.569Z",
       "error": null,
       "servingStaleData": false
     },
@@ -16,8 +16,8 @@
       "sourceName": "Butterfield Elementary Calendar",
       "ok": true,
       "empty": false,
-      "eventCount": 99,
-      "lastChecked": "2026-12-04T17:58:24.501Z",
+      "eventCount": 98,
+      "lastChecked": "2026-12-05T17:59:04.569Z",
       "error": null,
       "servingStaleData": false
     },
@@ -27,7 +27,7 @@
       "ok": true,
       "empty": true,
       "eventCount": 0,
-      "lastChecked": "2026-12-04T17:58:24.501Z",
+      "lastChecked": "2026-12-05T17:59:04.569Z",
       "error": null,
       "servingStaleData": false
     },
@@ -37,7 +37,7 @@
       "ok": true,
       "empty": false,
       "eventCount": 67,
-      "lastChecked": "2026-12-04T17:58:24.501Z",
+      "lastChecked": "2026-12-05T17:59:04.569Z",
       "error": null,
       "servingStaleData": false
     },
@@ -47,7 +47,7 @@
       "ok": true,
       "empty": false,
       "eventCount": 13,
-      "lastChecked": "2026-12-04T17:58:24.501Z",
+      "lastChecked": "2026-12-05T17:59:04.569Z",
       "error": null,
       "servingStaleData": false
     },
@@ -57,7 +57,7 @@
       "ok": true,
       "empty": false,
       "eventCount": 79,
-      "lastChecked": "2026-12-04T17:58:24.501Z",
+      "lastChecked": "2026-12-05T17:59:04.569Z",
       "error": null,
       "servingStaleData": false
     },
@@ -66,8 +66,8 @@
       "sourceName": "Manor Hill Elementary Public Events",
       "ok": true,
       "empty": false,
-      "eventCount": 210,
-      "lastChecked": "2026-12-04T17:58:24.501Z",
+      "eventCount": 240,
+      "lastChecked": "2026-12-05T17:59:04.569Z",
       "error": null,
       "servingStaleData": false
     },
@@ -76,8 +76,8 @@
       "sourceName": "Park View Elementary Calendar",
       "ok": true,
       "empty": false,
-      "eventCount": 149,
-      "lastChecked": "2026-12-04T17:58:24.501Z",
+      "eventCount": 148,
+      "lastChecked": "2026-12-05T17:59:04.569Z",
       "error": null,
       "servingStaleData": false
     },
@@ -86,8 +86,8 @@
       "sourceName": "Pleasant Lane Elementary Public Events",
       "ok": true,
       "empty": false,
-      "eventCount": 192,
-      "lastChecked": "2026-12-04T17:58:24.501Z",
+      "eventCount": 190,
+      "lastChecked": "2026-12-05T17:59:04.569Z",
       "error": null,
       "servingStaleData": false
     }
