@@ -2,52 +2,8 @@
   "sourceId": "d44-district",
   "sourceName": "District 44 Public Calendar",
   "sourceUrl": "https://www.sd44.org/resources/calendars",
-  "lastChecked": "2026-12-05T17:59:04.569Z",
+  "lastChecked": "2026-12-06T17:52:08.609Z",
   "events": [
-    {
-      "id": "d44-district-3dfe03ed8e37",
-      "title": "Dia De Los Muertos, Day of the Dead Event",
-      "description": null,
-      "startDate": "2026-11-06T00:00:00.000Z",
-      "endDate": "2026-11-06T02:00:00.000Z",
-      "allDay": false,
-      "location": "Madison Elementary School, 150 W Madison St, Lombard",
-      "schoolIds": [
-        "district"
-      ],
-      "category": "event",
-      "needsAction": false,
-      "sourceId": "d44-district",
-      "sourceName": "District 44 Public Calendar",
-      "sourceUrl": "https://www.sd44.org/resources/calendars",
-      "sourceType": "ics",
-      "importedAt": "2026-09-24T14:12:36.028Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
-    {
-      "id": "d44-district-f55c297cfeb1",
-      "title": "MPA Meeting Choir Room 2111",
-      "description": null,
-      "startDate": "2026-11-06T00:00:00.000Z",
-      "endDate": "2026-11-06T01:00:00.000Z",
-      "allDay": false,
-      "location": "Glenn Westlake Middle School, 1514 S Main St, Lombard",
-      "schoolIds": [
-        "district"
-      ],
-      "category": "performance",
-      "needsAction": false,
-      "sourceId": "d44-district",
-      "sourceName": "District 44 Public Calendar",
-      "sourceUrl": "https://www.sd44.org/resources/calendars",
-      "sourceType": "ics",
-      "importedAt": "2026-09-17T15:31:45.611Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
     {
       "id": "d44-district-cde743719c31",
       "title": "Madison PTA Movie Night",

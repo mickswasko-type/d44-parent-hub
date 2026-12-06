@@ -7,7 +7,7 @@
   "postedOn": "2026-11-20",
   "sourceName": "The Schroder Summary, Nov 20 issue",
   "sourceUrl": "https://ec.sd44.org/about-us/weekly-updates",
-  "lastChecked": "2026-12-05T17:59:08.246Z",
+  "lastChecked": "2026-12-06T17:52:12.933Z",
   "todo": [
     {
       "verb": "Remember",
@@ -29,13 +29,6 @@
     }
   ],
   "dates": [
-    {
-      "start": "2026-12-05",
-      "end": null,
-      "label": "Winterfest ❄️",
-      "onCalendar": true,
-      "needsAction": false
-    },
     {
       "start": "2026-12-21",
       "end": null,

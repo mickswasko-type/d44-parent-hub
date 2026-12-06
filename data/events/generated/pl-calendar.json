@@ -2,74 +2,8 @@
   "sourceId": "pl-calendar",
   "sourceName": "Pleasant Lane Elementary Public Events",
   "sourceUrl": "https://pl.sd44.org/",
-  "lastChecked": "2026-12-05T17:59:04.569Z",
+  "lastChecked": "2026-12-06T17:52:08.609Z",
   "events": [
-    {
-      "id": "pl-calendar-a453a2f87a5f",
-      "title": "Power Hour",
-      "description": null,
-      "startDate": "2026-11-05T21:15:00.000Z",
-      "endDate": "2026-11-05T22:30:00.000Z",
-      "allDay": false,
-      "location": null,
-      "schoolIds": [
-        "pl"
-      ],
-      "category": "event",
-      "needsAction": false,
-      "sourceId": "pl-calendar",
-      "sourceName": "Pleasant Lane Elementary Public Events",
-      "sourceUrl": "https://pl.sd44.org/",
-      "sourceType": "ics",
-      "importedAt": "2026-09-17T15:31:45.611Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
-    {
-      "id": "pl-calendar-d7ae04a85a71",
-      "title": "5th Grade Band & Orchestra Rehearsal",
-      "description": null,
-      "startDate": "2026-11-05T21:45:00.000Z",
-      "endDate": "2026-11-05T22:45:00.000Z",
-      "allDay": false,
-      "location": "Glenn Westlake Middle School, 1514 S Main St, Lombard, IL 60148, USA",
-      "schoolIds": [
-        "pl"
-      ],
-      "category": "performance",
-      "needsAction": false,
-      "sourceId": "pl-calendar",
-      "sourceName": "Pleasant Lane Elementary Public Events",
-      "sourceUrl": "https://pl.sd44.org/",
-      "sourceType": "ics",
-      "importedAt": "2026-09-17T15:31:45.611Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
-    {
-      "id": "pl-calendar-5976e2b563f7",
-      "title": "Music Parents Association (MPA) Meeting @ GWMS",
-      "description": "Enter through Door 17. Meeting in Choir Room #2111.",
-      "startDate": "2026-11-06T00:00:00.000Z",
-      "endDate": "2026-11-06T01:00:00.000Z",
-      "allDay": false,
-      "location": "Glenn Westlake Middle School, 1514 S Main St, Lombard, IL 60148, USA",
-      "schoolIds": [
-        "gw"
-      ],
-      "category": "performance",
-      "needsAction": false,
-      "sourceId": "pl-calendar",
-      "sourceName": "Pleasant Lane Elementary Public Events",
-      "sourceUrl": "https://pl.sd44.org/",
-      "sourceType": "ics",
-      "importedAt": "2026-10-08T16:28:31.274Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
     {
       "id": "pl-calendar-2a60c8a0c33d",
       "title": "Chorus Rehearsal",
