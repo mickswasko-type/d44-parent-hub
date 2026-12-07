@@ -2,33 +2,21 @@
   "id": "ec-summary",
   "schoolId": "ec",
   "name": "The Schroder Summary",
-  "postTitle": "Here is this week's Schroder Summary: November 20, 2026",
-  "postUrl": "https://www.parentsquare.com/feeds/97076835",
-  "postedOn": "2026-11-20",
-  "sourceName": "The Schroder Summary, Nov 20 issue",
+  "postTitle": "Here is this week's Schroder Summary: December 4, 2026",
+  "postUrl": "https://www.parentsquare.com/feeds/98620140",
+  "postedOn": "2026-12-04",
+  "sourceName": "The Schroder Summary, Dec 4 issue",
   "sourceUrl": "https://ec.sd44.org/about-us/weekly-updates",
-  "lastChecked": "2026-12-06T17:52:12.933Z",
-  "todo": [
-    {
-      "verb": "Remember",
-      "topic": "Parent-Teacher Conferences",
-      "date": null,
-      "url": "https://www.parentsquare.com/feeds/97076835"
-    },
-    {
-      "verb": "Remember",
-      "topic": "November 23 – December 5: Scholastic Book Fair 📚",
-      "date": null,
-      "url": "https://www.parentsquare.com/feeds/97076835"
-    },
-    {
-      "verb": "Give feedback",
-      "topic": "D44 Family Technology & Screen Time Survey",
-      "date": null,
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdPGtP9nlLUjn7TSk3c4qxvvDWCPLLDKO_xxKNjc4C0ZSli2A/viewform?usp=dialog"
-    }
-  ],
+  "lastChecked": "2026-12-07T22:51:54.336Z",
+  "todo": [],
   "dates": [
+    {
+      "start": "2026-12-18",
+      "end": null,
+      "label": "Pajama Day 💤",
+      "onCalendar": false,
+      "needsAction": true
+    },
     {
       "start": "2026-12-21",
       "end": null,
@@ -49,15 +37,20 @@
       "label": "No School: Institute Day",
       "onCalendar": true,
       "needsAction": false
+    },
+    {
+      "start": "2027-01-19",
+      "end": null,
+      "label": "No School: Family Engagement Day: Museum @JSECC",
+      "onCalendar": true,
+      "needsAction": false
     }
   ],
   "topics": [
-    "Making Memories This Thanksgiving! 🧡",
-    "💜💙 Meet Our Team: Ms. Karly 💜💙",
-    "Happy Thanksgiving",
-    "Join Our Team – No Prior Experience Required",
-    "No prior experience is necessary",
-    "D44 is Hiring"
+    "We can't wait to see you at our 10th Annual Winterfest this Saturday",
+    "🧑‍🎄⛄❄️",
+    "We’re Hiring Substitute Teachers",
+    "Join Our Team – No Prior Experience Required"
   ],
   "resources": []
 }

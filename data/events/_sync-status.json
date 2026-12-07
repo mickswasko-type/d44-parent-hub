@@ -1,13 +1,13 @@
 {
-  "ranAt": "2026-12-06T17:52:08.609Z",
+  "ranAt": "2026-12-07T22:51:50.724Z",
   "statuses": [
     {
       "sourceId": "d44-district",
       "sourceName": "District 44 Public Calendar",
       "ok": true,
       "empty": false,
-      "eventCount": 144,
-      "lastChecked": "2026-12-06T17:52:08.609Z",
+      "eventCount": 143,
+      "lastChecked": "2026-12-07T22:51:50.724Z",
       "error": null,
       "servingStaleData": false
     },
@@ -17,7 +17,7 @@
       "ok": true,
       "empty": false,
       "eventCount": 96,
-      "lastChecked": "2026-12-06T17:52:08.609Z",
+      "lastChecked": "2026-12-07T22:51:50.724Z",
       "error": null,
       "servingStaleData": false
     },
@@ -27,7 +27,7 @@
       "ok": true,
       "empty": true,
       "eventCount": 0,
-      "lastChecked": "2026-12-06T17:52:08.609Z",
+      "lastChecked": "2026-12-07T22:51:50.724Z",
       "error": null,
       "servingStaleData": false
     },
@@ -37,7 +37,7 @@
       "ok": true,
       "empty": false,
       "eventCount": 66,
-      "lastChecked": "2026-12-06T17:52:08.609Z",
+      "lastChecked": "2026-12-07T22:51:50.724Z",
       "error": null,
       "servingStaleData": false
     },
@@ -47,7 +47,7 @@
       "ok": true,
       "empty": false,
       "eventCount": 13,
-      "lastChecked": "2026-12-06T17:52:08.609Z",
+      "lastChecked": "2026-12-07T22:51:50.724Z",
       "error": null,
       "servingStaleData": false
     },
@@ -56,8 +56,8 @@
       "sourceName": "Madison Elementary Calendar",
       "ok": true,
       "empty": false,
-      "eventCount": 78,
-      "lastChecked": "2026-12-06T17:52:08.609Z",
+      "eventCount": 77,
+      "lastChecked": "2026-12-07T22:51:50.724Z",
       "error": null,
       "servingStaleData": false
     },
@@ -66,8 +66,8 @@
       "sourceName": "Manor Hill Elementary Public Events",
       "ok": true,
       "empty": false,
-      "eventCount": 238,
-      "lastChecked": "2026-12-06T17:52:08.609Z",
+      "eventCount": 226,
+      "lastChecked": "2026-12-07T22:51:50.724Z",
       "error": null,
       "servingStaleData": false
     },
@@ -76,8 +76,8 @@
       "sourceName": "Park View Elementary Calendar",
       "ok": true,
       "empty": false,
-      "eventCount": 145,
-      "lastChecked": "2026-12-06T17:52:08.609Z",
+      "eventCount": 173,
+      "lastChecked": "2026-12-07T22:51:50.724Z",
       "error": null,
       "servingStaleData": false
     },
@@ -87,7 +87,7 @@
       "ok": true,
       "empty": false,
       "eventCount": 187,
-      "lastChecked": "2026-12-06T17:52:08.609Z",
+      "lastChecked": "2026-12-07T22:51:50.724Z",
       "error": null,
       "servingStaleData": false
     }

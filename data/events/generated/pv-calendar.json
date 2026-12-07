@@ -2,7 +2,7 @@
   "sourceId": "pv-calendar",
   "sourceName": "Park View Elementary Calendar",
   "sourceUrl": "https://pv.sd44.org/",
-  "lastChecked": "2026-12-06T17:52:08.609Z",
+  "lastChecked": "2026-12-07T22:51:50.724Z",
   "events": [
     {
       "id": "pv-calendar-b1df9530fdf5",
@@ -1171,6 +1171,28 @@
       "actionDeadline": null
     },
     {
+      "id": "pv-calendar-ba953c3326d6",
+      "title": "Panther Success Squad",
+      "description": null,
+      "startDate": "2027-01-12T21:15:00.000Z",
+      "endDate": "2027-01-12T22:35:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "pv"
+      ],
+      "category": "event",
+      "needsAction": false,
+      "sourceId": "pv-calendar",
+      "sourceName": "Park View Elementary Calendar",
+      "sourceUrl": "https://pv.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-07T22:51:50.724Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "pv-calendar-24d1d638ac21",
       "title": "BOE Meeting",
       "description": null,
@@ -1193,6 +1215,28 @@
       "actionDeadline": null
     },
     {
+      "id": "pv-calendar-299fcc1cd06d",
+      "title": "Panther Success Squad",
+      "description": null,
+      "startDate": "2027-01-13T21:15:00.000Z",
+      "endDate": "2027-01-13T22:35:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "pv"
+      ],
+      "category": "event",
+      "needsAction": false,
+      "sourceId": "pv-calendar",
+      "sourceName": "Park View Elementary Calendar",
+      "sourceUrl": "https://pv.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-07T22:51:50.724Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "pv-calendar-1d19e54d4e27",
       "title": "4th Grade Band & Orchestra Rehearsal",
       "description": null,
@@ -1210,6 +1254,28 @@
       "sourceUrl": "https://pv.sd44.org/",
       "sourceType": "ics",
       "importedAt": "2026-09-17T15:31:45.611Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "pv-calendar-e27d92a103d7",
+      "title": "Panther Success Squad",
+      "description": null,
+      "startDate": "2027-01-14T21:15:00.000Z",
+      "endDate": "2027-01-14T22:35:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "pv"
+      ],
+      "category": "event",
+      "needsAction": false,
+      "sourceId": "pv-calendar",
+      "sourceName": "Park View Elementary Calendar",
+      "sourceUrl": "https://pv.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-07T22:51:50.724Z",
       "manualOverride": false,
       "featured": false,
       "actionDeadline": null
@@ -1303,6 +1369,50 @@
       "actionDeadline": null
     },
     {
+      "id": "pv-calendar-03020a0c1394",
+      "title": "Panther Success Squad",
+      "description": null,
+      "startDate": "2027-01-19T21:15:00.000Z",
+      "endDate": "2027-01-19T22:35:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "pv"
+      ],
+      "category": "event",
+      "needsAction": false,
+      "sourceId": "pv-calendar",
+      "sourceName": "Park View Elementary Calendar",
+      "sourceUrl": "https://pv.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-07T22:51:50.724Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "pv-calendar-d7c225409092",
+      "title": "Panther Success Squad",
+      "description": null,
+      "startDate": "2027-01-20T21:15:00.000Z",
+      "endDate": "2027-01-20T22:35:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "pv"
+      ],
+      "category": "event",
+      "needsAction": false,
+      "sourceId": "pv-calendar",
+      "sourceName": "Park View Elementary Calendar",
+      "sourceUrl": "https://pv.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-07T22:51:50.724Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "pv-calendar-3e784fa1753e",
       "title": "4th Grade Band & Orchestra Winter Concert",
       "description": null,
@@ -1320,6 +1430,28 @@
       "sourceUrl": "https://pv.sd44.org/",
       "sourceType": "ics",
       "importedAt": "2026-09-17T15:31:45.611Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "pv-calendar-867d1ad362ba",
+      "title": "Panther Success Squad",
+      "description": null,
+      "startDate": "2027-01-21T21:15:00.000Z",
+      "endDate": "2027-01-21T22:35:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "pv"
+      ],
+      "category": "event",
+      "needsAction": false,
+      "sourceId": "pv-calendar",
+      "sourceName": "Park View Elementary Calendar",
+      "sourceUrl": "https://pv.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-07T22:51:50.724Z",
       "manualOverride": false,
       "featured": false,
       "actionDeadline": null
@@ -1413,6 +1545,28 @@
       "actionDeadline": null
     },
     {
+      "id": "pv-calendar-c70c9bdcab72",
+      "title": "Panther Success Squad",
+      "description": null,
+      "startDate": "2027-01-26T21:15:00.000Z",
+      "endDate": "2027-01-26T22:35:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "pv"
+      ],
+      "category": "event",
+      "needsAction": false,
+      "sourceId": "pv-calendar",
+      "sourceName": "Park View Elementary Calendar",
+      "sourceUrl": "https://pv.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-07T22:51:50.724Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "pv-calendar-51da5ade725d",
       "title": "4th Grade Band & Orchestra Rehearsal",
       "description": null,
@@ -1452,6 +1606,28 @@
       "sourceUrl": "https://pv.sd44.org/",
       "sourceType": "ics",
       "importedAt": "2026-09-17T15:55:26.864Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "pv-calendar-e9efa9520a9c",
+      "title": "Panther Success Squad",
+      "description": null,
+      "startDate": "2027-01-28T21:15:00.000Z",
+      "endDate": "2027-01-28T22:35:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "pv"
+      ],
+      "category": "event",
+      "needsAction": false,
+      "sourceId": "pv-calendar",
+      "sourceName": "Park View Elementary Calendar",
+      "sourceUrl": "https://pv.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-07T22:51:50.724Z",
       "manualOverride": false,
       "featured": false,
       "actionDeadline": null
@@ -1501,6 +1677,28 @@
       "actionDeadline": null
     },
     {
+      "id": "pv-calendar-235a29b6014a",
+      "title": "Panther Success Squad",
+      "description": null,
+      "startDate": "2027-02-02T21:15:00.000Z",
+      "endDate": "2027-02-02T22:35:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "pv"
+      ],
+      "category": "event",
+      "needsAction": false,
+      "sourceId": "pv-calendar",
+      "sourceName": "Park View Elementary Calendar",
+      "sourceUrl": "https://pv.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-07T22:51:50.724Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "pv-calendar-ea6f20c162ad",
       "title": "4th Grade Band & Orchestra Rehearsal",
       "description": null,
@@ -1518,6 +1716,50 @@
       "sourceUrl": "https://pv.sd44.org/",
       "sourceType": "ics",
       "importedAt": "2026-09-17T15:31:45.611Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "pv-calendar-2847b8ef9f3f",
+      "title": "Panther Success Squad",
+      "description": null,
+      "startDate": "2027-02-03T21:15:00.000Z",
+      "endDate": "2027-02-03T22:35:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "pv"
+      ],
+      "category": "event",
+      "needsAction": false,
+      "sourceId": "pv-calendar",
+      "sourceName": "Park View Elementary Calendar",
+      "sourceUrl": "https://pv.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-07T22:51:50.724Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "pv-calendar-c798201cb638",
+      "title": "Panther Success Squad",
+      "description": null,
+      "startDate": "2027-02-04T21:15:00.000Z",
+      "endDate": "2027-02-04T22:35:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "pv"
+      ],
+      "category": "event",
+      "needsAction": false,
+      "sourceId": "pv-calendar",
+      "sourceName": "Park View Elementary Calendar",
+      "sourceUrl": "https://pv.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-07T22:51:50.724Z",
       "manualOverride": false,
       "featured": false,
       "actionDeadline": null
@@ -1589,6 +1831,28 @@
       "actionDeadline": null
     },
     {
+      "id": "pv-calendar-393304570ec5",
+      "title": "Panther Success Squad",
+      "description": null,
+      "startDate": "2027-02-09T21:15:00.000Z",
+      "endDate": "2027-02-09T22:35:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "pv"
+      ],
+      "category": "event",
+      "needsAction": false,
+      "sourceId": "pv-calendar",
+      "sourceName": "Park View Elementary Calendar",
+      "sourceUrl": "https://pv.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-07T22:51:50.724Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "pv-calendar-597b1b1532d6",
       "title": "4th Grade Band & Orchestra Rehearsal",
       "description": null,
@@ -1628,6 +1892,50 @@
       "sourceUrl": "https://pv.sd44.org/",
       "sourceType": "ics",
       "importedAt": "2026-09-17T15:31:45.611Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "pv-calendar-25fa5450a7f7",
+      "title": "Panther Success Squad",
+      "description": null,
+      "startDate": "2027-02-10T21:15:00.000Z",
+      "endDate": "2027-02-10T22:35:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "pv"
+      ],
+      "category": "event",
+      "needsAction": false,
+      "sourceId": "pv-calendar",
+      "sourceName": "Park View Elementary Calendar",
+      "sourceUrl": "https://pv.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-07T22:51:50.724Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "pv-calendar-f68995a73082",
+      "title": "Panther Success Squad",
+      "description": null,
+      "startDate": "2027-02-11T21:15:00.000Z",
+      "endDate": "2027-02-11T22:35:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "pv"
+      ],
+      "category": "event",
+      "needsAction": false,
+      "sourceId": "pv-calendar",
+      "sourceName": "Park View Elementary Calendar",
+      "sourceUrl": "https://pv.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-07T22:51:50.724Z",
       "manualOverride": false,
       "featured": false,
       "actionDeadline": null
@@ -1721,6 +2029,28 @@
       "actionDeadline": null
     },
     {
+      "id": "pv-calendar-c7c98a033c26",
+      "title": "Panther Success Squad",
+      "description": null,
+      "startDate": "2027-02-16T21:15:00.000Z",
+      "endDate": "2027-02-16T22:35:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "pv"
+      ],
+      "category": "event",
+      "needsAction": false,
+      "sourceId": "pv-calendar",
+      "sourceName": "Park View Elementary Calendar",
+      "sourceUrl": "https://pv.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-07T22:51:50.724Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "pv-calendar-393437086632",
       "title": "4th Grade Band & Orchestra Rehearsal",
       "description": null,
@@ -1738,6 +2068,50 @@
       "sourceUrl": "https://pv.sd44.org/",
       "sourceType": "ics",
       "importedAt": "2026-09-17T15:31:45.611Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "pv-calendar-e57604357b0c",
+      "title": "Panther Success Squad",
+      "description": null,
+      "startDate": "2027-02-17T21:15:00.000Z",
+      "endDate": "2027-02-17T22:35:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "pv"
+      ],
+      "category": "event",
+      "needsAction": false,
+      "sourceId": "pv-calendar",
+      "sourceName": "Park View Elementary Calendar",
+      "sourceUrl": "https://pv.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-07T22:51:50.724Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "pv-calendar-0491ebbfaac9",
+      "title": "Panther Success Squad",
+      "description": null,
+      "startDate": "2027-02-18T21:15:00.000Z",
+      "endDate": "2027-02-18T22:35:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "pv"
+      ],
+      "category": "event",
+      "needsAction": false,
+      "sourceId": "pv-calendar",
+      "sourceName": "Park View Elementary Calendar",
+      "sourceUrl": "https://pv.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-07T22:51:50.724Z",
       "manualOverride": false,
       "featured": false,
       "actionDeadline": null
@@ -1809,6 +2183,28 @@
       "actionDeadline": null
     },
     {
+      "id": "pv-calendar-fdfc060ff025",
+      "title": "Panther Success Squad",
+      "description": null,
+      "startDate": "2027-02-23T21:15:00.000Z",
+      "endDate": "2027-02-23T22:35:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "pv"
+      ],
+      "category": "event",
+      "needsAction": false,
+      "sourceId": "pv-calendar",
+      "sourceName": "Park View Elementary Calendar",
+      "sourceUrl": "https://pv.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-07T22:51:50.724Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "pv-calendar-78c2ee11a826",
       "title": "4th Grade Band & Orchestra Rehearsal",
       "description": null,
@@ -1826,6 +2222,50 @@
       "sourceUrl": "https://pv.sd44.org/",
       "sourceType": "ics",
       "importedAt": "2026-09-17T15:31:45.611Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "pv-calendar-75cebe7f2239",
+      "title": "Panther Success Squad",
+      "description": null,
+      "startDate": "2027-02-24T21:15:00.000Z",
+      "endDate": "2027-02-24T22:35:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "pv"
+      ],
+      "category": "event",
+      "needsAction": false,
+      "sourceId": "pv-calendar",
+      "sourceName": "Park View Elementary Calendar",
+      "sourceUrl": "https://pv.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-07T22:51:50.724Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "pv-calendar-194235f2681f",
+      "title": "Panther Success Squad",
+      "description": null,
+      "startDate": "2027-02-25T21:15:00.000Z",
+      "endDate": "2027-02-25T22:35:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "pv"
+      ],
+      "category": "event",
+      "needsAction": false,
+      "sourceId": "pv-calendar",
+      "sourceName": "Park View Elementary Calendar",
+      "sourceUrl": "https://pv.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-07T22:51:50.724Z",
       "manualOverride": false,
       "featured": false,
       "actionDeadline": null
@@ -1963,6 +2403,28 @@
       "actionDeadline": null
     },
     {
+      "id": "pv-calendar-342beed0cedb",
+      "title": "Panther Success Squad",
+      "description": null,
+      "startDate": "2027-03-02T21:15:00.000Z",
+      "endDate": "2027-03-02T22:35:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "pv"
+      ],
+      "category": "event",
+      "needsAction": false,
+      "sourceId": "pv-calendar",
+      "sourceName": "Park View Elementary Calendar",
+      "sourceUrl": "https://pv.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-07T22:51:50.724Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "pv-calendar-278553d11d43",
       "title": "4th Grade Band & Orchestra Rehearsal",
       "description": null,
@@ -1980,6 +2442,50 @@
       "sourceUrl": "https://pv.sd44.org/",
       "sourceType": "ics",
       "importedAt": "2026-09-17T15:31:45.611Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "pv-calendar-02d0ec49a99f",
+      "title": "Panther Success Squad",
+      "description": null,
+      "startDate": "2027-03-03T21:15:00.000Z",
+      "endDate": "2027-03-03T22:35:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "pv"
+      ],
+      "category": "event",
+      "needsAction": false,
+      "sourceId": "pv-calendar",
+      "sourceName": "Park View Elementary Calendar",
+      "sourceUrl": "https://pv.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-07T22:51:50.724Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "pv-calendar-43577720ef00",
+      "title": "Panther Success Squad",
+      "description": null,
+      "startDate": "2027-03-04T21:15:00.000Z",
+      "endDate": "2027-03-04T22:35:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "pv"
+      ],
+      "category": "event",
+      "needsAction": false,
+      "sourceId": "pv-calendar",
+      "sourceName": "Park View Elementary Calendar",
+      "sourceUrl": "https://pv.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-07T22:51:50.724Z",
       "manualOverride": false,
       "featured": false,
       "actionDeadline": null
@@ -2051,6 +2557,28 @@
       "actionDeadline": null
     },
     {
+      "id": "pv-calendar-cbdfaa2c773a",
+      "title": "Panther Success Squad",
+      "description": null,
+      "startDate": "2027-03-09T21:15:00.000Z",
+      "endDate": "2027-03-09T22:35:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "pv"
+      ],
+      "category": "event",
+      "needsAction": false,
+      "sourceId": "pv-calendar",
+      "sourceName": "Park View Elementary Calendar",
+      "sourceUrl": "https://pv.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-07T22:51:50.724Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "pv-calendar-6c578584f593",
       "title": "4th Grade Band & Orchestra Rehearsal",
       "description": null,
@@ -2090,6 +2618,50 @@
       "sourceUrl": "https://pv.sd44.org/",
       "sourceType": "ics",
       "importedAt": "2026-09-17T15:31:45.611Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "pv-calendar-a6e13ea6b35e",
+      "title": "Panther Success Squad",
+      "description": null,
+      "startDate": "2027-03-10T21:15:00.000Z",
+      "endDate": "2027-03-10T22:35:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "pv"
+      ],
+      "category": "event",
+      "needsAction": false,
+      "sourceId": "pv-calendar",
+      "sourceName": "Park View Elementary Calendar",
+      "sourceUrl": "https://pv.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-07T22:51:50.724Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "pv-calendar-c0b0b4258c32",
+      "title": "Panther Success Squad",
+      "description": null,
+      "startDate": "2027-03-11T21:15:00.000Z",
+      "endDate": "2027-03-11T22:35:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "pv"
+      ],
+      "category": "event",
+      "needsAction": false,
+      "sourceId": "pv-calendar",
+      "sourceName": "Park View Elementary Calendar",
+      "sourceUrl": "https://pv.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-07T22:51:50.724Z",
       "manualOverride": false,
       "featured": false,
       "actionDeadline": null
@@ -2200,6 +2772,50 @@
       "sourceUrl": "https://pv.sd44.org/",
       "sourceType": "ics",
       "importedAt": "2026-09-17T15:31:45.611Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "pv-calendar-88295f1fe1d8",
+      "title": "Panther Success Squad",
+      "description": null,
+      "startDate": "2027-03-17T20:15:00.000Z",
+      "endDate": "2027-03-17T21:35:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "pv"
+      ],
+      "category": "event",
+      "needsAction": false,
+      "sourceId": "pv-calendar",
+      "sourceName": "Park View Elementary Calendar",
+      "sourceUrl": "https://pv.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-07T22:51:50.724Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "pv-calendar-cdc3c0aa0de6",
+      "title": "Panther Success Squad",
+      "description": null,
+      "startDate": "2027-03-18T20:15:00.000Z",
+      "endDate": "2027-03-18T21:35:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "pv"
+      ],
+      "category": "event",
+      "needsAction": false,
+      "sourceId": "pv-calendar",
+      "sourceName": "Park View Elementary Calendar",
+      "sourceUrl": "https://pv.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-07T22:51:50.724Z",
       "manualOverride": false,
       "featured": false,
       "actionDeadline": null
@@ -2557,7 +3173,7 @@
       "actionDeadline": null
     },
     {
-      "id": "pv-calendar-75be94a275d1",
+      "id": "pv-calendar-877ef5ea1531",
       "title": "4th Grade Band & Orchestra Rehearsal",
       "description": null,
       "startDate": "2027-04-14T21:00:00.000Z",
@@ -2579,7 +3195,7 @@
       "actionDeadline": null
     },
     {
-      "id": "pv-calendar-877ef5ea1531",
+      "id": "pv-calendar-75be94a275d1",
       "title": "4th Grade Band & Orchestra Rehearsal",
       "description": null,
       "startDate": "2027-04-14T21:00:00.000Z",

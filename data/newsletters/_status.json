@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-06T17:52:12.933Z",
+  "ranAt": "2026-12-07T22:51:54.336Z",
   "statuses": [
     {
       "id": "wh-star",
@@ -7,15 +7,15 @@
       "postedOn": "2026-10-16",
       "newDates": 0,
       "error": null,
-      "lastChecked": "2026-12-06T17:52:12.933Z"
+      "lastChecked": "2026-12-07T22:51:54.336Z"
     },
     {
       "id": "ec-summary",
       "ok": true,
-      "postedOn": "2026-11-20",
-      "newDates": 0,
+      "postedOn": "2026-12-04",
+      "newDates": 1,
       "error": null,
-      "lastChecked": "2026-12-06T17:52:12.933Z"
+      "lastChecked": "2026-12-07T22:51:54.336Z"
     }
   ]
 }
