@@ -2,118 +2,8 @@
   "sourceId": "mh-calendar",
   "sourceName": "Manor Hill Elementary Public Events",
   "sourceUrl": "https://mh.sd44.org/",
-  "lastChecked": "2026-12-08T21:22:12.223Z",
+  "lastChecked": "2026-12-10T00:04:50.415Z",
   "events": [
-    {
-      "id": "mh-calendar-51c85f8bf277",
-      "title": "Game On Round#3, Grades 1-5",
-      "description": "Students can play individual games. Students will play team/groups games",
-      "startDate": "2026-11-09T13:45:00.000Z",
-      "endDate": "2026-11-09T14:15:00.000Z",
-      "allDay": false,
-      "location": null,
-      "schoolIds": [
-        "mh"
-      ],
-      "category": "event",
-      "needsAction": false,
-      "sourceId": "mh-calendar",
-      "sourceName": "Manor Hill Elementary Public Events",
-      "sourceUrl": "https://mh.sd44.org/",
-      "sourceType": "ics",
-      "importedAt": "2026-10-22T14:31:00.937Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
-    {
-      "id": "mh-calendar-c25527d48b3c",
-      "title": "Open Gym Basketball 4-5 boys",
-      "description": "Students will have a choice to work on individual skills. Students can work in partners to work on skills. Students can play 3 on 3, 5 on 5",
-      "startDate": "2026-11-09T17:25:00.000Z",
-      "endDate": "2026-11-09T17:55:00.000Z",
-      "allDay": false,
-      "location": "North Gym",
-      "schoolIds": [
-        "mh"
-      ],
-      "category": "sports",
-      "needsAction": false,
-      "sourceId": "mh-calendar",
-      "sourceName": "Manor Hill Elementary Public Events",
-      "sourceUrl": "https://mh.sd44.org/",
-      "sourceType": "ics",
-      "importedAt": "2026-10-22T14:31:00.937Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
-    {
-      "id": "mh-calendar-def99c50d0f3",
-      "title": "Exceptional Eagles",
-      "description": null,
-      "startDate": "2026-11-09T17:30:00.000Z",
-      "endDate": "2026-11-09T18:20:00.000Z",
-      "allDay": false,
-      "location": null,
-      "schoolIds": [
-        "mh"
-      ],
-      "category": "event",
-      "needsAction": false,
-      "sourceId": "mh-calendar",
-      "sourceName": "Manor Hill Elementary Public Events",
-      "sourceUrl": "https://mh.sd44.org/",
-      "sourceType": "ics",
-      "importedAt": "2026-10-22T14:31:00.937Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
-    {
-      "id": "mh-calendar-173de953ba47",
-      "title": "Recess Arts and Crafts",
-      "description": null,
-      "startDate": "2026-11-09T17:30:00.000Z",
-      "endDate": "2026-11-09T17:55:00.000Z",
-      "allDay": false,
-      "location": "Sheehan's room",
-      "schoolIds": [
-        "mh"
-      ],
-      "category": "holiday",
-      "needsAction": false,
-      "sourceId": "mh-calendar",
-      "sourceName": "Manor Hill Elementary Public Events",
-      "sourceUrl": "https://mh.sd44.org/",
-      "sourceType": "ics",
-      "importedAt": "2026-10-22T14:31:00.937Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
-    {
-      "id": "mh-calendar-df0dc423f9fc",
-      "title": "Trading Cards Game Club/ Pokemon",
-      "description": "Students will learn about different types of trading card games. They will be learning how to play and the rules of the games.\n\nGrades 3-5 Sheehan",
-      "startDate": "2026-11-09T21:20:00.000Z",
-      "endDate": "2026-11-09T22:20:00.000Z",
-      "allDay": false,
-      "location": null,
-      "schoolIds": [
-        "mh"
-      ],
-      "category": "event",
-      "needsAction": false,
-      "sourceId": "mh-calendar",
-      "sourceName": "Manor Hill Elementary Public Events",
-      "sourceUrl": "https://mh.sd44.org/",
-      "sourceType": "ics",
-      "importedAt": "2026-10-22T14:31:00.937Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
     {
       "id": "mh-calendar-bbd4ca46caf9",
       "title": "Chorus",
@@ -2777,6 +2667,28 @@
       "actionDeadline": null
     },
     {
+      "id": "mh-calendar-41673f3aa77d",
+      "title": "Recess Arts & Crafts part 2",
+      "description": "Learning to crochet &amp; bead art, learning different drawing &amp; art techniques",
+      "startDate": "2027-01-04T17:30:00.000Z",
+      "endDate": "2027-01-04T17:55:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "holiday",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-10T00:04:50.415Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "mh-calendar-7d15713d03a7",
       "title": "Trading Cards Game Club/ Pokemon",
       "description": "Students will learn about different types of trading card games. They will be learning how to play and the rules of the games.\n\nGrades 3-5 Sheehan",
@@ -2887,6 +2799,28 @@
       "actionDeadline": null
     },
     {
+      "id": "mh-calendar-67ba806a633e",
+      "title": "Recess Arts & Crafts part 2",
+      "description": "Learning to crochet &amp; bead art, learning different drawing &amp; art techniques",
+      "startDate": "2027-01-05T17:30:00.000Z",
+      "endDate": "2027-01-05T17:55:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "holiday",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-10T00:04:50.415Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "mh-calendar-afe7f8972dbb",
       "title": "Game On Round #4",
       "description": null,
@@ -2926,6 +2860,28 @@
       "sourceUrl": "https://mh.sd44.org/",
       "sourceType": "ics",
       "importedAt": "2026-10-17T12:58:29.499Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "mh-calendar-048017380dd2",
+      "title": "Recess Arts & Crafts part 2",
+      "description": "Learning to crochet &amp; bead art, learning different drawing &amp; art techniques",
+      "startDate": "2027-01-06T17:30:00.000Z",
+      "endDate": "2027-01-06T17:55:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "holiday",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-10T00:04:50.415Z",
       "manualOverride": false,
       "featured": false,
       "actionDeadline": null
@@ -2975,6 +2931,28 @@
       "actionDeadline": null
     },
     {
+      "id": "mh-calendar-30cc33d92ac7",
+      "title": "Recess Arts & Crafts part 2",
+      "description": "Learning to crochet &amp; bead art, learning different drawing &amp; art techniques",
+      "startDate": "2027-01-07T17:30:00.000Z",
+      "endDate": "2027-01-07T17:55:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "holiday",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-10T00:04:50.415Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "mh-calendar-ddb5a4c1b095",
       "title": "Game On Round #4",
       "description": null,
@@ -3019,6 +2997,28 @@
       "actionDeadline": null
     },
     {
+      "id": "mh-calendar-4023c39b5513",
+      "title": "Recess Arts & Crafts part 2",
+      "description": "Learning to crochet &amp; bead art, learning different drawing &amp; art techniques",
+      "startDate": "2027-01-08T17:30:00.000Z",
+      "endDate": "2027-01-08T17:55:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "holiday",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-10T00:04:50.415Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "mh-calendar-9e01ec1040b0",
       "title": "Game On Round #4",
       "description": null,
@@ -3058,6 +3058,28 @@
       "sourceUrl": "https://mh.sd44.org/",
       "sourceType": "ics",
       "importedAt": "2026-10-22T14:31:00.937Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "mh-calendar-e566709a2706",
+      "title": "Recess Arts & Crafts part 2",
+      "description": "Learning to crochet &amp; bead art, learning different drawing &amp; art techniques",
+      "startDate": "2027-01-11T17:30:00.000Z",
+      "endDate": "2027-01-11T17:55:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "holiday",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-10T00:04:50.415Z",
       "manualOverride": false,
       "featured": false,
       "actionDeadline": null
@@ -3195,6 +3217,28 @@
       "actionDeadline": null
     },
     {
+      "id": "mh-calendar-70bbf276e0da",
+      "title": "Recess Arts & Crafts part 2",
+      "description": "Learning to crochet &amp; bead art, learning different drawing &amp; art techniques",
+      "startDate": "2027-01-12T17:30:00.000Z",
+      "endDate": "2027-01-12T17:55:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "holiday",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-10T00:04:50.415Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "mh-calendar-e68671d0f4df",
       "title": "Game On Round #4",
       "description": null,
@@ -3234,6 +3278,28 @@
       "sourceUrl": "https://mh.sd44.org/",
       "sourceType": "ics",
       "importedAt": "2026-10-17T12:58:29.499Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "mh-calendar-789a4a5a06fb",
+      "title": "Recess Arts & Crafts part 2",
+      "description": "Learning to crochet &amp; bead art, learning different drawing &amp; art techniques",
+      "startDate": "2027-01-13T17:30:00.000Z",
+      "endDate": "2027-01-13T17:55:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "holiday",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-10T00:04:50.415Z",
       "manualOverride": false,
       "featured": false,
       "actionDeadline": null
@@ -3283,6 +3349,28 @@
       "actionDeadline": null
     },
     {
+      "id": "mh-calendar-fb5bd6cb056d",
+      "title": "Recess Arts & Crafts part 2",
+      "description": "Learning to crochet &amp; bead art, learning different drawing &amp; art techniques",
+      "startDate": "2027-01-14T17:30:00.000Z",
+      "endDate": "2027-01-14T17:55:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "holiday",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-10T00:04:50.415Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "mh-calendar-5b4637f0dd47",
       "title": "No School- Institute Day",
       "description": null,
@@ -3300,6 +3388,28 @@
       "sourceUrl": "https://mh.sd44.org/",
       "sourceType": "ics",
       "importedAt": "2026-10-07T16:28:28.773Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "mh-calendar-b68997d0e131",
+      "title": "Recess Arts & Crafts part 2",
+      "description": "Learning to crochet &amp; bead art, learning different drawing &amp; art techniques",
+      "startDate": "2027-01-15T17:30:00.000Z",
+      "endDate": "2027-01-15T17:55:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "holiday",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-10T00:04:50.415Z",
       "manualOverride": false,
       "featured": false,
       "actionDeadline": null
@@ -3415,6 +3525,28 @@
       "actionDeadline": null
     },
     {
+      "id": "mh-calendar-4e19eae70c18",
+      "title": "Recess Arts & Crafts part 2",
+      "description": "Learning to crochet &amp; bead art, learning different drawing &amp; art techniques",
+      "startDate": "2027-01-19T17:30:00.000Z",
+      "endDate": "2027-01-19T17:55:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "holiday",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-10T00:04:50.415Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "mh-calendar-a057177fde08",
       "title": "Game On Round #4",
       "description": null,
@@ -3454,6 +3586,28 @@
       "sourceUrl": "https://mh.sd44.org/",
       "sourceType": "ics",
       "importedAt": "2026-10-17T12:58:29.499Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "mh-calendar-2aa422c13c0d",
+      "title": "Recess Arts & Crafts part 2",
+      "description": "Learning to crochet &amp; bead art, learning different drawing &amp; art techniques",
+      "startDate": "2027-01-20T17:30:00.000Z",
+      "endDate": "2027-01-20T17:55:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "holiday",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-10T00:04:50.415Z",
       "manualOverride": false,
       "featured": false,
       "actionDeadline": null
@@ -3503,6 +3657,28 @@
       "actionDeadline": null
     },
     {
+      "id": "mh-calendar-4c13410b482a",
+      "title": "Recess Arts & Crafts part 2",
+      "description": "Learning to crochet &amp; bead art, learning different drawing &amp; art techniques",
+      "startDate": "2027-01-21T17:30:00.000Z",
+      "endDate": "2027-01-21T17:55:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "holiday",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-10T00:04:50.415Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "mh-calendar-a0453b125c90",
       "title": "Game On Round #4",
       "description": null,
@@ -3542,6 +3718,28 @@
       "sourceUrl": "https://mh.sd44.org/",
       "sourceType": "ics",
       "importedAt": "2026-11-11T17:07:43.931Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "mh-calendar-fb046af9d307",
+      "title": "Recess Arts & Crafts part 2",
+      "description": "Learning to crochet &amp; bead art, learning different drawing &amp; art techniques",
+      "startDate": "2027-01-22T17:30:00.000Z",
+      "endDate": "2027-01-22T17:55:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "holiday",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-10T00:04:50.415Z",
       "manualOverride": false,
       "featured": false,
       "actionDeadline": null
@@ -3608,6 +3806,28 @@
       "sourceUrl": "https://mh.sd44.org/",
       "sourceType": "ics",
       "importedAt": "2026-10-22T14:31:00.937Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "mh-calendar-4364faa6c02e",
+      "title": "Recess Arts & Crafts part 2",
+      "description": "Learning to crochet &amp; bead art, learning different drawing &amp; art techniques",
+      "startDate": "2027-01-25T17:30:00.000Z",
+      "endDate": "2027-01-25T17:55:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "holiday",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-10T00:04:50.415Z",
       "manualOverride": false,
       "featured": false,
       "actionDeadline": null
@@ -3701,6 +3921,28 @@
       "actionDeadline": null
     },
     {
+      "id": "mh-calendar-1db12e644dc9",
+      "title": "Recess Arts & Crafts part 2",
+      "description": "Learning to crochet &amp; bead art, learning different drawing &amp; art techniques",
+      "startDate": "2027-01-26T17:30:00.000Z",
+      "endDate": "2027-01-26T17:55:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "holiday",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-10T00:04:50.415Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "mh-calendar-a6c71f8adf57",
       "title": "Early Release- 1:15pm dismissal",
       "description": null,
@@ -3767,6 +4009,28 @@
       "actionDeadline": null
     },
     {
+      "id": "mh-calendar-2866c496afe3",
+      "title": "Recess Arts & Crafts part 2",
+      "description": "Learning to crochet &amp; bead art, learning different drawing &amp; art techniques",
+      "startDate": "2027-01-27T17:30:00.000Z",
+      "endDate": "2027-01-27T17:55:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "holiday",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-10T00:04:50.415Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "mh-calendar-5e1057cd9400",
       "title": "Open Gym Basketball 4-5 boys",
       "description": "Students will have a choice to work on individual skills. Students can work in partners to work on skills. Students can play 3 on 3, 5 on 5",
@@ -3784,6 +4048,28 @@
       "sourceUrl": "https://mh.sd44.org/",
       "sourceType": "ics",
       "importedAt": "2026-10-22T14:31:00.937Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "mh-calendar-2a979a0713d2",
+      "title": "Recess Arts & Crafts part 2",
+      "description": "Learning to crochet &amp; bead art, learning different drawing &amp; art techniques",
+      "startDate": "2027-01-28T17:30:00.000Z",
+      "endDate": "2027-01-28T17:55:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "holiday",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-10T00:04:50.415Z",
       "manualOverride": false,
       "featured": false,
       "actionDeadline": null
@@ -3811,6 +4097,28 @@
       "actionDeadline": null
     },
     {
+      "id": "mh-calendar-949a0e023e33",
+      "title": "Recess Arts & Crafts part 2",
+      "description": "Learning to crochet &amp; bead art, learning different drawing &amp; art techniques",
+      "startDate": "2027-01-29T17:30:00.000Z",
+      "endDate": "2027-01-29T17:55:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "holiday",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-10T00:04:50.415Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "mh-calendar-e82ab283c8f6",
       "title": "Open Gym Basketball 4-5 boys",
       "description": "Students will have a choice to work on individual skills. Students can work in partners to work on skills. Students can play 3 on 3, 5 on 5",
@@ -3828,6 +4136,28 @@
       "sourceUrl": "https://mh.sd44.org/",
       "sourceType": "ics",
       "importedAt": "2026-10-22T14:31:00.937Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "mh-calendar-d5fac5dd4b24",
+      "title": "Recess Arts & Crafts part 2",
+      "description": "Learning to crochet &amp; bead art, learning different drawing &amp; art techniques",
+      "startDate": "2027-02-01T17:30:00.000Z",
+      "endDate": "2027-02-01T17:55:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "holiday",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-10T00:04:50.415Z",
       "manualOverride": false,
       "featured": false,
       "actionDeadline": null
@@ -3921,6 +4251,28 @@
       "actionDeadline": null
     },
     {
+      "id": "mh-calendar-2bc79860dbb4",
+      "title": "Recess Arts & Crafts part 2",
+      "description": "Learning to crochet &amp; bead art, learning different drawing &amp; art techniques",
+      "startDate": "2027-02-02T17:30:00.000Z",
+      "endDate": "2027-02-02T17:55:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "holiday",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-10T00:04:50.415Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "mh-calendar-a866d959f1dd",
       "title": "Chess & Checkers Club-  3rd/4th & 5th",
       "description": null,
@@ -3943,6 +4295,50 @@
       "actionDeadline": null
     },
     {
+      "id": "mh-calendar-535b63409dfa",
+      "title": "Recess Arts & Crafts part 2",
+      "description": "Learning to crochet &amp; bead art, learning different drawing &amp; art techniques",
+      "startDate": "2027-02-03T17:30:00.000Z",
+      "endDate": "2027-02-03T17:55:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "holiday",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-10T00:04:50.415Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "mh-calendar-4318fe6719cc",
+      "title": "Recess Arts & Crafts part 2",
+      "description": "Learning to crochet &amp; bead art, learning different drawing &amp; art techniques",
+      "startDate": "2027-02-04T17:30:00.000Z",
+      "endDate": "2027-02-04T17:55:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "holiday",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-10T00:04:50.415Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "mh-calendar-563b3a114463",
       "title": "Crochet Club 4-5 girls",
       "description": "Student will work on own individual project. Student will work in small groups for learning the skill better.",
@@ -3960,6 +4356,50 @@
       "sourceUrl": "https://mh.sd44.org/",
       "sourceType": "ics",
       "importedAt": "2026-11-11T17:07:43.931Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "mh-calendar-d2454eb4b0ad",
+      "title": "Recess Arts & Crafts part 2",
+      "description": "Learning to crochet &amp; bead art, learning different drawing &amp; art techniques",
+      "startDate": "2027-02-05T17:30:00.000Z",
+      "endDate": "2027-02-05T17:55:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "holiday",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-10T00:04:50.415Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "mh-calendar-ace2cd92cdb4",
+      "title": "Recess Arts & Crafts part 2",
+      "description": "Learning to crochet &amp; bead art, learning different drawing &amp; art techniques",
+      "startDate": "2027-02-08T17:30:00.000Z",
+      "endDate": "2027-02-08T17:55:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "holiday",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-10T00:04:50.415Z",
       "manualOverride": false,
       "featured": false,
       "actionDeadline": null
@@ -4009,6 +4449,28 @@
       "actionDeadline": null
     },
     {
+      "id": "mh-calendar-f51f99867187",
+      "title": "Recess Arts & Crafts part 2",
+      "description": "Learning to crochet &amp; bead art, learning different drawing &amp; art techniques",
+      "startDate": "2027-02-09T17:30:00.000Z",
+      "endDate": "2027-02-09T17:55:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "holiday",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-10T00:04:50.415Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "mh-calendar-240df6aa5387",
       "title": "Chess & Checkers Club-  3rd/4th & 5th",
       "description": null,
@@ -4031,6 +4493,50 @@
       "actionDeadline": null
     },
     {
+      "id": "mh-calendar-5d4a24ea2e3b",
+      "title": "Recess Arts & Crafts part 2",
+      "description": "Learning to crochet &amp; bead art, learning different drawing &amp; art techniques",
+      "startDate": "2027-02-10T17:30:00.000Z",
+      "endDate": "2027-02-10T17:55:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "holiday",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-10T00:04:50.415Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "mh-calendar-4c62c85e9334",
+      "title": "Recess Arts & Crafts part 2",
+      "description": "Learning to crochet &amp; bead art, learning different drawing &amp; art techniques",
+      "startDate": "2027-02-11T17:30:00.000Z",
+      "endDate": "2027-02-11T17:55:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "holiday",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-10T00:04:50.415Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "mh-calendar-3a15caad2bb4",
       "title": "Half Day- 11:40 dismissal",
       "description": null,
@@ -4048,6 +4554,28 @@
       "sourceUrl": "https://mh.sd44.org/",
       "sourceType": "ics",
       "importedAt": "2026-10-07T16:28:28.773Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "mh-calendar-7f6b237647b4",
+      "title": "Recess Arts & Crafts part 2",
+      "description": "Learning to crochet &amp; bead art, learning different drawing &amp; art techniques",
+      "startDate": "2027-02-12T17:30:00.000Z",
+      "endDate": "2027-02-12T17:55:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "holiday",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-10T00:04:50.415Z",
       "manualOverride": false,
       "featured": false,
       "actionDeadline": null
@@ -4097,6 +4625,28 @@
       "actionDeadline": null
     },
     {
+      "id": "mh-calendar-d328f79646ba",
+      "title": "Recess Arts & Crafts part 2",
+      "description": "Learning to crochet &amp; bead art, learning different drawing &amp; art techniques",
+      "startDate": "2027-02-16T17:30:00.000Z",
+      "endDate": "2027-02-16T17:55:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "holiday",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-10T00:04:50.415Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "mh-calendar-5efaea18f0a2",
       "title": "Chess & Checkers Club-  3rd/4th & 5th",
       "description": null,
@@ -4114,6 +4664,50 @@
       "sourceUrl": "https://mh.sd44.org/",
       "sourceType": "ics",
       "importedAt": "2026-10-17T12:58:29.499Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "mh-calendar-1a5cf4847692",
+      "title": "Recess Arts & Crafts part 2",
+      "description": "Learning to crochet &amp; bead art, learning different drawing &amp; art techniques",
+      "startDate": "2027-02-17T17:30:00.000Z",
+      "endDate": "2027-02-17T17:55:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "holiday",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-10T00:04:50.415Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "mh-calendar-ac9f22a58d09",
+      "title": "Recess Arts & Crafts part 2",
+      "description": "Learning to crochet &amp; bead art, learning different drawing &amp; art techniques",
+      "startDate": "2027-02-18T17:30:00.000Z",
+      "endDate": "2027-02-18T17:55:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "holiday",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-10T00:04:50.415Z",
       "manualOverride": false,
       "featured": false,
       "actionDeadline": null
@@ -4141,6 +4735,50 @@
       "actionDeadline": null
     },
     {
+      "id": "mh-calendar-82597cc80ecc",
+      "title": "Recess Arts & Crafts part 2",
+      "description": "Learning to crochet &amp; bead art, learning different drawing &amp; art techniques",
+      "startDate": "2027-02-19T17:30:00.000Z",
+      "endDate": "2027-02-19T17:55:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "holiday",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-10T00:04:50.415Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "mh-calendar-78ba4bfb576e",
+      "title": "Recess Arts & Crafts part 2",
+      "description": "Learning to crochet &amp; bead art, learning different drawing &amp; art techniques",
+      "startDate": "2027-02-22T17:30:00.000Z",
+      "endDate": "2027-02-22T17:55:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "holiday",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-10T00:04:50.415Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "mh-calendar-1abaeee0e9bf",
       "title": "Chorus",
       "description": null,
@@ -4163,6 +4801,28 @@
       "actionDeadline": null
     },
     {
+      "id": "mh-calendar-f9444d6f5f09",
+      "title": "Recess Arts & Crafts part 2",
+      "description": "Learning to crochet &amp; bead art, learning different drawing &amp; art techniques",
+      "startDate": "2027-02-23T17:30:00.000Z",
+      "endDate": "2027-02-23T17:55:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "holiday",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-10T00:04:50.415Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "mh-calendar-4b4150fd33c9",
       "title": "Chess & Checkers Club-  3rd/4th & 5th",
       "description": null,
@@ -4180,6 +4840,50 @@
       "sourceUrl": "https://mh.sd44.org/",
       "sourceType": "ics",
       "importedAt": "2026-10-17T12:58:29.499Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "mh-calendar-5e5cdfd0005a",
+      "title": "Recess Arts & Crafts part 2",
+      "description": "Learning to crochet &amp; bead art, learning different drawing &amp; art techniques",
+      "startDate": "2027-02-24T17:30:00.000Z",
+      "endDate": "2027-02-24T17:55:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "holiday",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-10T00:04:50.415Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "mh-calendar-b41e5e1aa7a7",
+      "title": "Recess Arts & Crafts part 2",
+      "description": "Learning to crochet &amp; bead art, learning different drawing &amp; art techniques",
+      "startDate": "2027-02-25T17:30:00.000Z",
+      "endDate": "2027-02-25T17:55:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "holiday",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-10T00:04:50.415Z",
       "manualOverride": false,
       "featured": false,
       "actionDeadline": null
