@@ -2,118 +2,8 @@
   "sourceId": "mh-calendar",
   "sourceName": "Manor Hill Elementary Public Events",
   "sourceUrl": "https://mh.sd44.org/",
-  "lastChecked": "2026-12-10T00:04:50.415Z",
+  "lastChecked": "2026-12-11T02:37:54.624Z",
   "events": [
-    {
-      "id": "mh-calendar-bbd4ca46caf9",
-      "title": "Chorus",
-      "description": null,
-      "startDate": "2026-11-10T13:45:00.000Z",
-      "endDate": "2026-11-10T14:15:00.000Z",
-      "allDay": false,
-      "location": null,
-      "schoolIds": [
-        "mh"
-      ],
-      "category": "event",
-      "needsAction": false,
-      "sourceId": "mh-calendar",
-      "sourceName": "Manor Hill Elementary Public Events",
-      "sourceUrl": "https://mh.sd44.org/",
-      "sourceType": "ics",
-      "importedAt": "2026-10-28T16:02:57.540Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
-    {
-      "id": "mh-calendar-61013d678490",
-      "title": "Forever Friends Club,  Gr2-5",
-      "description": "Participation in the peer buddy club will teach all students to learn impt life skills to promote understanding, cooperation and communication between general education students and students with special needs.\n\nNecka and Barry",
-      "startDate": "2026-11-10T13:45:00.000Z",
-      "endDate": "2026-11-10T14:15:00.000Z",
-      "allDay": false,
-      "location": null,
-      "schoolIds": [
-        "mh"
-      ],
-      "category": "event",
-      "needsAction": false,
-      "sourceId": "mh-calendar",
-      "sourceName": "Manor Hill Elementary Public Events",
-      "sourceUrl": "https://mh.sd44.org/",
-      "sourceType": "ics",
-      "importedAt": "2026-10-22T14:31:00.937Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
-    {
-      "id": "mh-calendar-eed04b191aef",
-      "title": "Game On Round#3, Grades 1-5",
-      "description": "Students can play individual games. Students will play team/groups games",
-      "startDate": "2026-11-10T13:45:00.000Z",
-      "endDate": "2026-11-10T14:15:00.000Z",
-      "allDay": false,
-      "location": null,
-      "schoolIds": [
-        "mh"
-      ],
-      "category": "event",
-      "needsAction": false,
-      "sourceId": "mh-calendar",
-      "sourceName": "Manor Hill Elementary Public Events",
-      "sourceUrl": "https://mh.sd44.org/",
-      "sourceType": "ics",
-      "importedAt": "2026-10-22T14:31:00.937Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
-    {
-      "id": "mh-calendar-63a12eac5657",
-      "title": "Crochet Club 4-5 girls",
-      "description": "Student will work on own individual project. Student will work in small groups for learning the skill better.",
-      "startDate": "2026-11-10T17:25:00.000Z",
-      "endDate": "2026-11-10T17:55:00.000Z",
-      "allDay": false,
-      "location": null,
-      "schoolIds": [
-        "mh"
-      ],
-      "category": "event",
-      "needsAction": false,
-      "sourceId": "mh-calendar",
-      "sourceName": "Manor Hill Elementary Public Events",
-      "sourceUrl": "https://mh.sd44.org/",
-      "sourceType": "ics",
-      "importedAt": "2026-11-11T17:07:43.931Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
-    {
-      "id": "mh-calendar-cff5be836d0d",
-      "title": "Recess Arts and Crafts",
-      "description": null,
-      "startDate": "2026-11-10T17:30:00.000Z",
-      "endDate": "2026-11-10T17:55:00.000Z",
-      "allDay": false,
-      "location": "Sheehan's room",
-      "schoolIds": [
-        "mh"
-      ],
-      "category": "holiday",
-      "needsAction": false,
-      "sourceId": "mh-calendar",
-      "sourceName": "Manor Hill Elementary Public Events",
-      "sourceUrl": "https://mh.sd44.org/",
-      "sourceType": "ics",
-      "importedAt": "2026-10-22T14:31:00.937Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
     {
       "id": "mh-calendar-20ba69d8c9a2",
       "title": "Game On Round#3, Grades 1-5",
@@ -5021,6 +4911,50 @@
       "actionDeadline": null
     },
     {
+      "id": "mh-calendar-2ee005ec40fe",
+      "title": "Special Olympics Club Thurs./Friday",
+      "description": "Prepare students to participate in the 2027 Special Olympics. Students will work on the steps taken during the softball throw, 25/50M dash and relay races. Peer helpers will attend the club to support Special Olympics participants ( peer modeling.)",
+      "startDate": "2027-03-04T13:45:00.000Z",
+      "endDate": "2027-03-04T14:15:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "sports",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-11T02:37:54.624Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "mh-calendar-4f8758d84ba1",
+      "title": "Special Olympics Club Thurs./Friday",
+      "description": "Prepare students to participate in the 2027 Special Olympics. Students will work on the steps taken during the softball throw, 25/50M dash and relay races. Peer helpers will attend the club to support Special Olympics participants ( peer modeling.)",
+      "startDate": "2027-03-05T13:45:00.000Z",
+      "endDate": "2027-03-05T14:15:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "sports",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-11T02:37:54.624Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "mh-calendar-6d2f56b0b3d9",
       "title": "Trading Cards Game Club/ Pokemon",
       "description": "Students will learn about different types of trading card games. They will be learning how to play and the rules of the games.\n\nGrades 3-5 Sheehan",
@@ -5082,6 +5016,50 @@
       "sourceUrl": "https://mh.sd44.org/",
       "sourceType": "ics",
       "importedAt": "2026-10-17T12:58:29.499Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "mh-calendar-2ed67f530f47",
+      "title": "Special Olympics Club Thurs./Friday",
+      "description": "Prepare students to participate in the 2027 Special Olympics. Students will work on the steps taken during the softball throw, 25/50M dash and relay races. Peer helpers will attend the club to support Special Olympics participants ( peer modeling.)",
+      "startDate": "2027-03-11T13:45:00.000Z",
+      "endDate": "2027-03-11T14:15:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "sports",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-11T02:37:54.624Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "mh-calendar-18a6cf9a2f33",
+      "title": "Special Olympics Club Thurs./Friday",
+      "description": "Prepare students to participate in the 2027 Special Olympics. Students will work on the steps taken during the softball throw, 25/50M dash and relay races. Peer helpers will attend the club to support Special Olympics participants ( peer modeling.)",
+      "startDate": "2027-03-12T13:45:00.000Z",
+      "endDate": "2027-03-12T14:15:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "sports",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-11T02:37:54.624Z",
       "manualOverride": false,
       "featured": false,
       "actionDeadline": null
@@ -5175,6 +5153,28 @@
       "actionDeadline": null
     },
     {
+      "id": "mh-calendar-b3ebab41f134",
+      "title": "Special Olympics Club Thurs./Friday",
+      "description": "Prepare students to participate in the 2027 Special Olympics. Students will work on the steps taken during the softball throw, 25/50M dash and relay races. Peer helpers will attend the club to support Special Olympics participants ( peer modeling.)",
+      "startDate": "2027-03-18T12:45:00.000Z",
+      "endDate": "2027-03-18T13:15:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "sports",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-11T02:37:54.624Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "mh-calendar-cd5aecaba87d",
       "title": "Manor Hill PTA Meeting- LRC",
       "description": null,
@@ -5192,6 +5192,28 @@
       "sourceUrl": "https://mh.sd44.org/",
       "sourceType": "ics",
       "importedAt": "2026-09-17T15:31:45.611Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "mh-calendar-1cbe23e6e50b",
+      "title": "Special Olympics Club Thurs./Friday",
+      "description": "Prepare students to participate in the 2027 Special Olympics. Students will work on the steps taken during the softball throw, 25/50M dash and relay races. Peer helpers will attend the club to support Special Olympics participants ( peer modeling.)",
+      "startDate": "2027-03-19T12:45:00.000Z",
+      "endDate": "2027-03-19T13:15:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "sports",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-11T02:37:54.624Z",
       "manualOverride": false,
       "featured": false,
       "actionDeadline": null
@@ -5241,6 +5263,28 @@
       "actionDeadline": null
     },
     {
+      "id": "mh-calendar-7222439c43f2",
+      "title": "Special Olympics Club Thurs./Friday",
+      "description": "Prepare students to participate in the 2027 Special Olympics. Students will work on the steps taken during the softball throw, 25/50M dash and relay races. Peer helpers will attend the club to support Special Olympics participants ( peer modeling.)",
+      "startDate": "2027-03-25T12:45:00.000Z",
+      "endDate": "2027-03-25T13:15:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "sports",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-11T02:37:54.624Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "mh-calendar-f9a10c745313",
       "title": "No School",
       "description": null,
@@ -5280,6 +5324,50 @@
       "sourceUrl": "https://mh.sd44.org/",
       "sourceType": "ics",
       "importedAt": "2026-10-28T16:02:57.540Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "mh-calendar-bf8247dc7390",
+      "title": "Special Olympics Club Thurs./Friday",
+      "description": "Prepare students to participate in the 2027 Special Olympics. Students will work on the steps taken during the softball throw, 25/50M dash and relay races. Peer helpers will attend the club to support Special Olympics participants ( peer modeling.)",
+      "startDate": "2027-04-08T12:45:00.000Z",
+      "endDate": "2027-04-08T13:15:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "sports",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-11T02:37:54.624Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "mh-calendar-45cee4c193c4",
+      "title": "Special Olympics Club Thurs./Friday",
+      "description": "Prepare students to participate in the 2027 Special Olympics. Students will work on the steps taken during the softball throw, 25/50M dash and relay races. Peer helpers will attend the club to support Special Olympics participants ( peer modeling.)",
+      "startDate": "2027-04-09T12:45:00.000Z",
+      "endDate": "2027-04-09T13:15:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "sports",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-11T02:37:54.624Z",
       "manualOverride": false,
       "featured": false,
       "actionDeadline": null
@@ -5329,6 +5417,28 @@
       "actionDeadline": null
     },
     {
+      "id": "mh-calendar-47afb6efa31f",
+      "title": "Special Olympics Club Thurs./Friday",
+      "description": "Prepare students to participate in the 2027 Special Olympics. Students will work on the steps taken during the softball throw, 25/50M dash and relay races. Peer helpers will attend the club to support Special Olympics participants ( peer modeling.)",
+      "startDate": "2027-04-15T12:45:00.000Z",
+      "endDate": "2027-04-15T13:15:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "sports",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-11T02:37:54.624Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "mh-calendar-d499a5bf4b79",
       "title": "Manor Hill PTA Meeting- LRC",
       "description": null,
@@ -5346,6 +5456,28 @@
       "sourceUrl": "https://mh.sd44.org/",
       "sourceType": "ics",
       "importedAt": "2026-09-17T15:31:45.611Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "mh-calendar-d4cbf464d9f7",
+      "title": "Special Olympics Club Thurs./Friday",
+      "description": "Prepare students to participate in the 2027 Special Olympics. Students will work on the steps taken during the softball throw, 25/50M dash and relay races. Peer helpers will attend the club to support Special Olympics participants ( peer modeling.)",
+      "startDate": "2027-04-16T12:45:00.000Z",
+      "endDate": "2027-04-16T13:15:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "sports",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-11T02:37:54.624Z",
       "manualOverride": false,
       "featured": false,
       "actionDeadline": null
@@ -5395,6 +5527,50 @@
       "actionDeadline": null
     },
     {
+      "id": "mh-calendar-44de7273eb81",
+      "title": "Special Olympics Club Thurs./Friday",
+      "description": "Prepare students to participate in the 2027 Special Olympics. Students will work on the steps taken during the softball throw, 25/50M dash and relay races. Peer helpers will attend the club to support Special Olympics participants ( peer modeling.)",
+      "startDate": "2027-04-22T12:45:00.000Z",
+      "endDate": "2027-04-22T13:15:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "sports",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-11T02:37:54.624Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "mh-calendar-16dd293d3d0b",
+      "title": "Special Olympics Club Thurs./Friday",
+      "description": "Prepare students to participate in the 2027 Special Olympics. Students will work on the steps taken during the softball throw, 25/50M dash and relay races. Peer helpers will attend the club to support Special Olympics participants ( peer modeling.)",
+      "startDate": "2027-04-23T12:45:00.000Z",
+      "endDate": "2027-04-23T13:15:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "sports",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-11T02:37:54.624Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "mh-calendar-95006a70da9e",
       "title": "Chorus",
       "description": null,
@@ -5417,6 +5593,28 @@
       "actionDeadline": null
     },
     {
+      "id": "mh-calendar-0587017fee20",
+      "title": "Special Olympics Club Thurs./Friday",
+      "description": "Prepare students to participate in the 2027 Special Olympics. Students will work on the steps taken during the softball throw, 25/50M dash and relay races. Peer helpers will attend the club to support Special Olympics participants ( peer modeling.)",
+      "startDate": "2027-04-29T12:45:00.000Z",
+      "endDate": "2027-04-29T13:15:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "sports",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-11T02:37:54.624Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "mh-calendar-28ac52caa02a",
       "title": "D44 Choral Festival @ Glenbard East High School",
       "description": null,
@@ -5434,6 +5632,28 @@
       "sourceUrl": "https://mh.sd44.org/",
       "sourceType": "ics",
       "importedAt": "2026-10-13T16:56:48.246Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "mh-calendar-2c1cffc7b496",
+      "title": "Special Olympics Club Thurs./Friday",
+      "description": "Prepare students to participate in the 2027 Special Olympics. Students will work on the steps taken during the softball throw, 25/50M dash and relay races. Peer helpers will attend the club to support Special Olympics participants ( peer modeling.)",
+      "startDate": "2027-04-30T12:45:00.000Z",
+      "endDate": "2027-04-30T13:15:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "mh"
+      ],
+      "category": "sports",
+      "needsAction": false,
+      "sourceId": "mh-calendar",
+      "sourceName": "Manor Hill Elementary Public Events",
+      "sourceUrl": "https://mh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-11T02:37:54.624Z",
       "manualOverride": false,
       "featured": false,
       "actionDeadline": null

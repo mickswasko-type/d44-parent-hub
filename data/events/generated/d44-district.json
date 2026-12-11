@@ -2,30 +2,8 @@
   "sourceId": "d44-district",
   "sourceName": "District 44 Public Calendar",
   "sourceUrl": "https://www.sd44.org/resources/calendars",
-  "lastChecked": "2026-12-10T00:04:50.415Z",
+  "lastChecked": "2026-12-11T02:37:54.624Z",
   "events": [
-    {
-      "id": "d44-district-f30afa3a8bef",
-      "title": "Regular Board Meeting",
-      "description": null,
-      "startDate": "2026-11-11T00:00:00.000Z",
-      "endDate": "2026-11-11T01:00:00.000Z",
-      "allDay": false,
-      "location": "150 W Madison St, Lombard",
-      "schoolIds": [
-        "district"
-      ],
-      "category": "meeting",
-      "needsAction": false,
-      "sourceId": "d44-district",
-      "sourceName": "District 44 Public Calendar",
-      "sourceUrl": "https://www.sd44.org/resources/calendars",
-      "sourceType": "ics",
-      "importedAt": "2026-09-17T15:31:45.611Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
     {
       "id": "d44-district-fb70bf878e3e",
       "title": "PTA Council Meeting",
@@ -797,6 +775,50 @@
       "actionDeadline": null
     },
     {
+      "id": "d44-district-fb2b773df27d",
+      "title": "Madison PTA Meeting",
+      "description": null,
+      "startDate": "2027-01-08T01:00:00.000Z",
+      "endDate": "2027-01-08T02:00:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "md"
+      ],
+      "category": "pta",
+      "needsAction": false,
+      "sourceId": "d44-district",
+      "sourceName": "District 44 Public Calendar",
+      "sourceUrl": "https://www.sd44.org/resources/calendars",
+      "sourceType": "ics",
+      "importedAt": "2026-12-11T02:37:54.624Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "d44-district-1e0a5f8c50ef",
+      "title": "Madison Movie Night",
+      "description": null,
+      "startDate": "2027-01-09T00:30:00.000Z",
+      "endDate": "2027-01-09T02:30:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "md"
+      ],
+      "category": "event",
+      "needsAction": false,
+      "sourceId": "d44-district",
+      "sourceName": "District 44 Public Calendar",
+      "sourceUrl": "https://www.sd44.org/resources/calendars",
+      "sourceType": "ics",
+      "importedAt": "2026-12-11T02:37:54.624Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "d44-district-3a71d6225e29",
       "title": "Hammerschmidt PTA Meeting",
       "description": null,
@@ -1017,6 +1039,28 @@
       "actionDeadline": null
     },
     {
+      "id": "d44-district-c5ef931cc450",
+      "title": "Madison PTA Member Appreciation Week",
+      "description": null,
+      "startDate": "2027-01-25",
+      "endDate": "2027-01-29",
+      "allDay": true,
+      "location": null,
+      "schoolIds": [
+        "md"
+      ],
+      "category": "pta",
+      "needsAction": false,
+      "sourceId": "d44-district",
+      "sourceName": "District 44 Public Calendar",
+      "sourceUrl": "https://www.sd44.org/resources/calendars",
+      "sourceType": "ics",
+      "importedAt": "2026-12-11T02:37:54.624Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "d44-district-f31997295ae0",
       "title": "Chorus Concert, Pleasant Lane and Park View",
       "description": null,
@@ -1127,6 +1171,50 @@
       "actionDeadline": null
     },
     {
+      "id": "d44-district-5215a82c3731",
+      "title": "Madison PTA Meeting",
+      "description": null,
+      "startDate": "2027-02-05T01:00:00.000Z",
+      "endDate": "2027-02-05T02:00:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "md"
+      ],
+      "category": "pta",
+      "needsAction": false,
+      "sourceId": "d44-district",
+      "sourceName": "District 44 Public Calendar",
+      "sourceUrl": "https://www.sd44.org/resources/calendars",
+      "sourceType": "ics",
+      "importedAt": "2026-12-11T02:37:54.624Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "d44-district-ad792702949d",
+      "title": "Madison PTA Movie Night",
+      "description": null,
+      "startDate": "2027-02-06T00:30:00.000Z",
+      "endDate": "2027-02-06T02:30:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "md"
+      ],
+      "category": "pta",
+      "needsAction": false,
+      "sourceId": "d44-district",
+      "sourceName": "District 44 Public Calendar",
+      "sourceUrl": "https://www.sd44.org/resources/calendars",
+      "sourceType": "ics",
+      "importedAt": "2026-12-11T02:37:54.624Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "d44-district-04d4d907bb24",
       "title": "Park View Musical",
       "description": null,
@@ -1188,6 +1276,28 @@
       "sourceUrl": "https://www.sd44.org/resources/calendars",
       "sourceType": "ics",
       "importedAt": "2026-09-17T15:31:45.611Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "d44-district-6cd8569f81ca",
+      "title": "Madison Heritage Night in the Gym",
+      "description": null,
+      "startDate": "2027-02-11T00:00:00.000Z",
+      "endDate": "2027-02-11T02:00:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "md"
+      ],
+      "category": "event",
+      "needsAction": false,
+      "sourceId": "d44-district",
+      "sourceName": "District 44 Public Calendar",
+      "sourceUrl": "https://www.sd44.org/resources/calendars",
+      "sourceType": "ics",
+      "importedAt": "2026-12-11T02:37:54.624Z",
       "manualOverride": false,
       "featured": false,
       "actionDeadline": null
@@ -1567,6 +1677,28 @@
       "actionDeadline": null
     },
     {
+      "id": "d44-district-95b1d839b491",
+      "title": "Madison PTA Meeting",
+      "description": null,
+      "startDate": "2027-03-05T01:00:00.000Z",
+      "endDate": "2027-03-05T02:00:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "md"
+      ],
+      "category": "pta",
+      "needsAction": false,
+      "sourceId": "d44-district",
+      "sourceName": "District 44 Public Calendar",
+      "sourceUrl": "https://www.sd44.org/resources/calendars",
+      "sourceType": "ics",
+      "importedAt": "2026-12-11T02:37:54.624Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "d44-district-a45caa880ee9",
       "title": "Hammerschmidt PTA Movie Night",
       "description": null,
@@ -1584,6 +1716,28 @@
       "sourceUrl": "https://www.sd44.org/resources/calendars",
       "sourceType": "ics",
       "importedAt": "2026-09-17T15:31:45.611Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "d44-district-b55bd99427b0",
+      "title": "Madison PTA Movie Night",
+      "description": null,
+      "startDate": "2027-03-06T00:30:00.000Z",
+      "endDate": "2027-03-06T02:30:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "md"
+      ],
+      "category": "pta",
+      "needsAction": false,
+      "sourceId": "d44-district",
+      "sourceName": "District 44 Public Calendar",
+      "sourceUrl": "https://www.sd44.org/resources/calendars",
+      "sourceType": "ics",
+      "importedAt": "2026-12-11T02:37:54.624Z",
       "manualOverride": false,
       "featured": false,
       "actionDeadline": null
@@ -1963,6 +2117,50 @@
       "actionDeadline": null
     },
     {
+      "id": "d44-district-053d903ec593",
+      "title": "Madison PTA Meeting",
+      "description": null,
+      "startDate": "2027-04-09T00:00:00.000Z",
+      "endDate": "2027-04-09T01:00:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "md"
+      ],
+      "category": "pta",
+      "needsAction": false,
+      "sourceId": "d44-district",
+      "sourceName": "District 44 Public Calendar",
+      "sourceUrl": "https://www.sd44.org/resources/calendars",
+      "sourceType": "ics",
+      "importedAt": "2026-12-11T02:37:54.624Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "d44-district-bdf4b3ea5ab0",
+      "title": "Madison PTA Movie Night",
+      "description": null,
+      "startDate": "2027-04-09T23:30:00.000Z",
+      "endDate": "2027-04-10T01:30:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "md"
+      ],
+      "category": "pta",
+      "needsAction": false,
+      "sourceId": "d44-district",
+      "sourceName": "District 44 Public Calendar",
+      "sourceUrl": "https://www.sd44.org/resources/calendars",
+      "sourceType": "ics",
+      "importedAt": "2026-12-11T02:37:54.624Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "d44-district-a724d1848683",
       "title": "District 44 Pancake Day",
       "description": null,
@@ -1980,6 +2178,28 @@
       "sourceUrl": "https://www.sd44.org/resources/calendars",
       "sourceType": "ics",
       "importedAt": "2026-09-17T15:31:45.611Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "d44-district-245c62c1eff2",
+      "title": "Madison Book Fair in the Science Center",
+      "description": null,
+      "startDate": "2027-04-12",
+      "endDate": "2027-04-16",
+      "allDay": true,
+      "location": null,
+      "schoolIds": [
+        "md"
+      ],
+      "category": "event",
+      "needsAction": true,
+      "sourceId": "d44-district",
+      "sourceName": "District 44 Public Calendar",
+      "sourceUrl": "https://www.sd44.org/resources/calendars",
+      "sourceType": "ics",
+      "importedAt": "2026-12-11T02:37:54.624Z",
       "manualOverride": false,
       "featured": false,
       "actionDeadline": null
@@ -2046,6 +2266,28 @@
       "sourceUrl": "https://www.sd44.org/resources/calendars",
       "sourceType": "ics",
       "importedAt": "2026-09-17T15:55:26.864Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "d44-district-4abea693a7fc",
+      "title": "Madison PTA Art Show/Ice Cream Social/Book Fair Family Night",
+      "description": null,
+      "startDate": "2027-04-14T22:00:00.000Z",
+      "endDate": "2027-04-15T00:00:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "md"
+      ],
+      "category": "performance",
+      "needsAction": true,
+      "sourceId": "d44-district",
+      "sourceName": "District 44 Public Calendar",
+      "sourceUrl": "https://www.sd44.org/resources/calendars",
+      "sourceType": "ics",
+      "importedAt": "2026-12-11T02:37:54.624Z",
       "manualOverride": false,
       "featured": false,
       "actionDeadline": null
@@ -2469,6 +2711,72 @@
       "actionDeadline": null
     },
     {
+      "id": "d44-district-53eef2cb584c",
+      "title": "Madison PTA Meeting",
+      "description": null,
+      "startDate": "2027-05-07T00:00:00.000Z",
+      "endDate": "2027-05-07T01:00:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "md"
+      ],
+      "category": "pta",
+      "needsAction": false,
+      "sourceId": "d44-district",
+      "sourceName": "District 44 Public Calendar",
+      "sourceUrl": "https://www.sd44.org/resources/calendars",
+      "sourceType": "ics",
+      "importedAt": "2026-12-11T02:37:54.624Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "d44-district-735b5d3c54ba",
+      "title": "Madison PTA Movie Night",
+      "description": null,
+      "startDate": "2027-05-07T23:30:00.000Z",
+      "endDate": "2027-05-08T01:30:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "md"
+      ],
+      "category": "pta",
+      "needsAction": false,
+      "sourceId": "d44-district",
+      "sourceName": "District 44 Public Calendar",
+      "sourceUrl": "https://www.sd44.org/resources/calendars",
+      "sourceType": "ics",
+      "importedAt": "2026-12-11T02:37:54.624Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "d44-district-37ea3f22d72a",
+      "title": "Madison 5K",
+      "description": null,
+      "startDate": "2027-05-08T12:30:00.000Z",
+      "endDate": "2027-05-08T17:00:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "md"
+      ],
+      "category": "event",
+      "needsAction": false,
+      "sourceId": "d44-district",
+      "sourceName": "District 44 Public Calendar",
+      "sourceUrl": "https://www.sd44.org/resources/calendars",
+      "sourceType": "ics",
+      "importedAt": "2026-12-11T02:37:54.624Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "d44-district-f571c287da06",
       "title": "Beginning Band & Orchestra Registration Open House",
       "description": null,
@@ -2711,6 +3019,28 @@
       "actionDeadline": null
     },
     {
+      "id": "d44-district-724cff8f8194",
+      "title": "Madison PTA Garden Days",
+      "description": null,
+      "startDate": "2027-05-20",
+      "endDate": "2027-05-21",
+      "allDay": true,
+      "location": null,
+      "schoolIds": [
+        "md"
+      ],
+      "category": "pta",
+      "needsAction": false,
+      "sourceId": "d44-district",
+      "sourceName": "District 44 Public Calendar",
+      "sourceUrl": "https://www.sd44.org/resources/calendars",
+      "sourceType": "ics",
+      "importedAt": "2026-12-11T02:37:54.624Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "d44-district-60e1cee7906b",
       "title": "Park View Field Day",
       "description": null,
@@ -2750,6 +3080,28 @@
       "sourceUrl": "https://www.sd44.org/resources/calendars",
       "sourceType": "ics",
       "importedAt": "2026-09-17T15:31:45.611Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "d44-district-6badd62eb8f4",
+      "title": "Madison Field Day",
+      "description": null,
+      "startDate": "2027-05-28",
+      "endDate": "2027-05-28",
+      "allDay": true,
+      "location": null,
+      "schoolIds": [
+        "md"
+      ],
+      "category": "event",
+      "needsAction": false,
+      "sourceId": "d44-district",
+      "sourceName": "District 44 Public Calendar",
+      "sourceUrl": "https://www.sd44.org/resources/calendars",
+      "sourceType": "ics",
+      "importedAt": "2026-12-11T02:37:54.624Z",
       "manualOverride": false,
       "featured": false,
       "actionDeadline": null
