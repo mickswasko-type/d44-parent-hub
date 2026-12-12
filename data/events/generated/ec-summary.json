@@ -1,8 +1,8 @@
 {
   "sourceId": "ec-summary",
-  "sourceName": "The Schroder Summary, Dec 4 issue",
-  "sourceUrl": "https://www.parentsquare.com/feeds/98620140",
-  "lastChecked": "2026-12-11T02:37:58.268Z",
+  "sourceName": "The Schroder Summary, Dec 11 issue",
+  "sourceUrl": "https://www.parentsquare.com/feeds/99179916",
+  "lastChecked": "2026-12-12T02:28:17.950Z",
   "events": [
     {
       "id": "ec-summary-b4d19b12ae37",
@@ -18,10 +18,10 @@
       "category": "event",
       "needsAction": true,
       "sourceId": "ec-summary",
-      "sourceName": "The Schroder Summary, Dec 4 issue",
-      "sourceUrl": "https://www.parentsquare.com/feeds/98620140",
+      "sourceName": "The Schroder Summary, Dec 11 issue",
+      "sourceUrl": "https://www.parentsquare.com/feeds/99179916",
       "sourceType": "newsletter",
-      "importedAt": "2026-12-11T02:37:58.268Z",
+      "importedAt": "2026-12-12T02:28:17.950Z",
       "manualOverride": false,
       "featured": false,
       "actionDeadline": null

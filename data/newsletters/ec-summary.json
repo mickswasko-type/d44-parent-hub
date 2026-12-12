@@ -2,12 +2,12 @@
   "id": "ec-summary",
   "schoolId": "ec",
   "name": "The Schroder Summary",
-  "postTitle": "Here is this week's Schroder Summary: December 4, 2026",
-  "postUrl": "https://www.parentsquare.com/feeds/98620140",
-  "postedOn": "2026-12-04",
-  "sourceName": "The Schroder Summary, Dec 4 issue",
+  "postTitle": "Here is this week's Schroder Summary: December 11, 2026",
+  "postUrl": "https://www.parentsquare.com/feeds/99179916",
+  "postedOn": "2026-12-11",
+  "sourceName": "The Schroder Summary, Dec 11 issue",
   "sourceUrl": "https://ec.sd44.org/about-us/weekly-updates",
-  "lastChecked": "2026-12-11T02:37:58.268Z",
+  "lastChecked": "2026-12-12T02:28:17.950Z",
   "todo": [],
   "dates": [
     {
@@ -47,10 +47,7 @@
     }
   ],
   "topics": [
-    "We can't wait to see you at our 10th Annual Winterfest this Saturday",
-    "🧑‍🎄⛄❄️",
-    "We’re Hiring Substitute Teachers",
-    "Join Our Team – No Prior Experience Required"
+    "We’re Hiring Substitute Teachers"
   ],
   "resources": []
 }

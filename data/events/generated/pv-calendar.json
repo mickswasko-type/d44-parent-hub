@@ -2,30 +2,8 @@
   "sourceId": "pv-calendar",
   "sourceName": "Park View Elementary Calendar",
   "sourceUrl": "https://pv.sd44.org/",
-  "lastChecked": "2026-12-11T02:37:54.624Z",
+  "lastChecked": "2026-12-12T02:28:14.134Z",
   "events": [
-    {
-      "id": "pv-calendar-640682108a77",
-      "title": "Panther Success Squad",
-      "description": null,
-      "startDate": "2026-11-11T21:15:00.000Z",
-      "endDate": "2026-11-11T22:35:00.000Z",
-      "allDay": false,
-      "location": null,
-      "schoolIds": [
-        "pv"
-      ],
-      "category": "event",
-      "needsAction": false,
-      "sourceId": "pv-calendar",
-      "sourceName": "Park View Elementary Calendar",
-      "sourceUrl": "https://pv.sd44.org/",
-      "sourceType": "ics",
-      "importedAt": "2026-09-28T17:39:27.415Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
     {
       "id": "pv-calendar-b259483c697e",
       "title": "Panther Success Squad",

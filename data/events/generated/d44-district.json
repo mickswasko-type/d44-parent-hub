@@ -2,30 +2,8 @@
   "sourceId": "d44-district",
   "sourceName": "District 44 Public Calendar",
   "sourceUrl": "https://www.sd44.org/resources/calendars",
-  "lastChecked": "2026-12-11T02:37:54.624Z",
+  "lastChecked": "2026-12-12T02:28:14.134Z",
   "events": [
-    {
-      "id": "d44-district-fb70bf878e3e",
-      "title": "PTA Council Meeting",
-      "description": null,
-      "startDate": "2026-11-12T01:30:00.000Z",
-      "endDate": "2026-11-12T02:30:00.000Z",
-      "allDay": false,
-      "location": "Lombard Elementary District 44, 150 W Madison St, Lombard",
-      "schoolIds": [
-        "district"
-      ],
-      "category": "pta",
-      "needsAction": false,
-      "sourceId": "d44-district",
-      "sourceName": "District 44 Public Calendar",
-      "sourceUrl": "https://www.sd44.org/resources/calendars",
-      "sourceType": "ics",
-      "importedAt": "2026-09-17T15:31:45.611Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
     {
       "id": "d44-district-fa10a4dd965b",
       "title": "Madison PTA Meeting",
