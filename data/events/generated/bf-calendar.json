@@ -2,52 +2,8 @@
   "sourceId": "bf-calendar",
   "sourceName": "Butterfield Elementary Calendar",
   "sourceUrl": "https://bf.sd44.org/",
-  "lastChecked": "2026-12-12T02:28:14.134Z",
+  "lastChecked": "2026-12-13T01:10:33.090Z",
   "events": [
-    {
-      "id": "bf-calendar-cafbcb7333d9",
-      "title": "5th Grade Band & Orchestra Rehearsal",
-      "description": null,
-      "startDate": "2026-11-12T21:45:00.000Z",
-      "endDate": "2026-11-12T22:45:00.000Z",
-      "allDay": false,
-      "location": null,
-      "schoolIds": [
-        "bf"
-      ],
-      "category": "performance",
-      "needsAction": false,
-      "sourceId": "bf-calendar",
-      "sourceName": "Butterfield Elementary Calendar",
-      "sourceUrl": "https://bf.sd44.org/",
-      "sourceType": "ics",
-      "importedAt": "2026-09-17T15:31:45.611Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
-    {
-      "id": "bf-calendar-b9cb2c3657bd",
-      "title": "End of 1st Trimester",
-      "description": null,
-      "startDate": "2026-11-13",
-      "endDate": "2026-11-13",
-      "allDay": true,
-      "location": null,
-      "schoolIds": [
-        "bf"
-      ],
-      "category": "event",
-      "needsAction": false,
-      "sourceId": "bf-calendar",
-      "sourceName": "Butterfield Elementary Calendar",
-      "sourceUrl": "https://bf.sd44.org/",
-      "sourceType": "ics",
-      "importedAt": "2026-09-17T15:55:26.864Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
     {
       "id": "bf-calendar-266a2494f5f5",
       "title": "4th Grade Band & Orchestra Rehearsal",
