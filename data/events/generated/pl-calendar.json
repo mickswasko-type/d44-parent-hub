@@ -2,7 +2,7 @@
   "sourceId": "pl-calendar",
   "sourceName": "Pleasant Lane Elementary Public Events",
   "sourceUrl": "https://pl.sd44.org/",
-  "lastChecked": "2026-12-14T00:54:04.013Z",
+  "lastChecked": "2026-12-15T06:38:09.071Z",
   "events": [
     {
       "id": "pl-calendar-c19214e39e76",
@@ -880,6 +880,28 @@
       "sourceUrl": "https://pl.sd44.org/",
       "sourceType": "ics",
       "importedAt": "2026-10-01T16:27:16.532Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "pl-calendar-c0d1aae887de",
+      "title": "4th Grade Combined Band Rehearsal",
+      "description": null,
+      "startDate": "2026-12-15T22:00:00.000Z",
+      "endDate": "2026-12-15T23:00:00.000Z",
+      "allDay": false,
+      "location": "Glenn Westlake Middle School, 1514 S Main St, Lombard, IL 60148, USA",
+      "schoolIds": [
+        "pl"
+      ],
+      "category": "performance",
+      "needsAction": false,
+      "sourceId": "pl-calendar",
+      "sourceName": "Pleasant Lane Elementary Public Events",
+      "sourceUrl": "https://pl.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-15T06:38:09.071Z",
       "manualOverride": false,
       "featured": false,
       "actionDeadline": null

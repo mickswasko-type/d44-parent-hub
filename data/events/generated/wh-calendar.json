@@ -2,7 +2,7 @@
   "sourceId": "wh-calendar",
   "sourceName": "Hammerschmidt Elementary Calendar",
   "sourceUrl": "https://wh.sd44.org/",
-  "lastChecked": "2026-12-14T00:54:04.013Z",
+  "lastChecked": "2026-12-15T06:38:09.071Z",
   "events": [
     {
       "id": "wh-calendar-2dad97a00117",
@@ -467,6 +467,28 @@
       "actionDeadline": null
     },
     {
+      "id": "wh-calendar-d44831db101c",
+      "title": "Spirit Day: WHS Colors",
+      "description": null,
+      "startDate": "2027-01-08",
+      "endDate": "2027-01-08",
+      "allDay": true,
+      "location": null,
+      "schoolIds": [
+        "wh"
+      ],
+      "category": "event",
+      "needsAction": true,
+      "sourceId": "wh-calendar",
+      "sourceName": "Hammerschmidt Elementary Calendar",
+      "sourceUrl": "https://wh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-15T06:38:09.071Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "wh-calendar-dee1ac1fc6e0",
       "title": "PTA Meeting- LRC",
       "description": "Join with Google Meet: https://meet.google.com/wxf-xkti-hsr\nOr dial: (US) +1 413-398-2672 PIN: 648208702#\nMore phone numbers: https://tel.meet/wxf-xkti-hsr?pin=8051104427978&hs=7\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
@@ -533,6 +555,28 @@
       "actionDeadline": null
     },
     {
+      "id": "wh-calendar-f2c2edfaace2",
+      "title": "Spirit Day: Stuffed Animal Day",
+      "description": null,
+      "startDate": "2027-01-22",
+      "endDate": "2027-01-22",
+      "allDay": true,
+      "location": null,
+      "schoolIds": [
+        "wh"
+      ],
+      "category": "event",
+      "needsAction": true,
+      "sourceId": "wh-calendar",
+      "sourceName": "Hammerschmidt Elementary Calendar",
+      "sourceUrl": "https://wh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-15T06:38:09.071Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "wh-calendar-02741167a44f",
       "title": "PTA Movie Nighe",
       "description": null,
@@ -594,6 +638,28 @@
       "sourceUrl": "https://wh.sd44.org/",
       "sourceType": "ics",
       "importedAt": "2026-09-17T15:55:26.864Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "wh-calendar-a392bc163e0f",
+      "title": "Spirit Day: WHS Colors",
+      "description": null,
+      "startDate": "2027-02-05",
+      "endDate": "2027-02-05",
+      "allDay": true,
+      "location": null,
+      "schoolIds": [
+        "wh"
+      ],
+      "category": "event",
+      "needsAction": true,
+      "sourceId": "wh-calendar",
+      "sourceName": "Hammerschmidt Elementary Calendar",
+      "sourceUrl": "https://wh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-15T06:38:09.071Z",
       "manualOverride": false,
       "featured": false,
       "actionDeadline": null
@@ -797,6 +863,50 @@
       "actionDeadline": null
     },
     {
+      "id": "wh-calendar-95f8b1aa096a",
+      "title": "Spirit Week: Crazy Socks",
+      "description": null,
+      "startDate": "2027-03-01",
+      "endDate": "2027-03-01",
+      "allDay": true,
+      "location": null,
+      "schoolIds": [
+        "wh"
+      ],
+      "category": "event",
+      "needsAction": true,
+      "sourceId": "wh-calendar",
+      "sourceName": "Hammerschmidt Elementary Calendar",
+      "sourceUrl": "https://wh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-15T06:38:09.071Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "wh-calendar-d0452b289f62",
+      "title": "Spirit Week: T-Shirt with Words on it",
+      "description": null,
+      "startDate": "2027-03-02",
+      "endDate": "2027-03-02",
+      "allDay": true,
+      "location": null,
+      "schoolIds": [
+        "wh"
+      ],
+      "category": "event",
+      "needsAction": true,
+      "sourceId": "wh-calendar",
+      "sourceName": "Hammerschmidt Elementary Calendar",
+      "sourceUrl": "https://wh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-15T06:38:09.071Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "wh-calendar-2c9033aacb2b",
       "title": "PTA Dine - Out :  Brooks (20% of sales BOTH DAYS)",
       "description": null,
@@ -814,6 +924,28 @@
       "sourceUrl": "https://wh.sd44.org/",
       "sourceType": "ics",
       "importedAt": "2026-09-17T15:55:26.864Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "wh-calendar-107691b6508f",
+      "title": "Spirit Week: WHS Colors Day",
+      "description": null,
+      "startDate": "2027-03-03",
+      "endDate": "2027-03-03",
+      "allDay": true,
+      "location": null,
+      "schoolIds": [
+        "wh"
+      ],
+      "category": "event",
+      "needsAction": true,
+      "sourceId": "wh-calendar",
+      "sourceName": "Hammerschmidt Elementary Calendar",
+      "sourceUrl": "https://wh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-15T06:38:09.071Z",
       "manualOverride": false,
       "featured": false,
       "actionDeadline": null
@@ -841,6 +973,28 @@
       "actionDeadline": null
     },
     {
+      "id": "wh-calendar-371d8ef2ab40",
+      "title": "Spirit Week: Workout Clothes Day",
+      "description": null,
+      "startDate": "2027-03-04",
+      "endDate": "2027-03-04",
+      "allDay": true,
+      "location": null,
+      "schoolIds": [
+        "wh"
+      ],
+      "category": "event",
+      "needsAction": true,
+      "sourceId": "wh-calendar",
+      "sourceName": "Hammerschmidt Elementary Calendar",
+      "sourceUrl": "https://wh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-15T06:38:09.071Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "wh-calendar-0595290ff934",
       "title": "End of 2nd Trimester for Grades K-8",
       "description": null,
@@ -858,6 +1012,28 @@
       "sourceUrl": "https://wh.sd44.org/",
       "sourceType": "ics",
       "importedAt": "2026-09-17T15:55:26.864Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "wh-calendar-8e12d8b4256e",
+      "title": "Spirit Week: Hat/Headband Day",
+      "description": null,
+      "startDate": "2027-03-05",
+      "endDate": "2027-03-05",
+      "allDay": true,
+      "location": null,
+      "schoolIds": [
+        "wh"
+      ],
+      "category": "event",
+      "needsAction": true,
+      "sourceId": "wh-calendar",
+      "sourceName": "Hammerschmidt Elementary Calendar",
+      "sourceUrl": "https://wh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-15T06:38:09.071Z",
       "manualOverride": false,
       "featured": false,
       "actionDeadline": null
@@ -973,6 +1149,28 @@
       "actionDeadline": null
     },
     {
+      "id": "wh-calendar-f3f6514d1e7c",
+      "title": "Spirit Day: PJ Day",
+      "description": null,
+      "startDate": "2027-03-19",
+      "endDate": "2027-03-19",
+      "allDay": true,
+      "location": null,
+      "schoolIds": [
+        "wh"
+      ],
+      "category": "event",
+      "needsAction": true,
+      "sourceId": "wh-calendar",
+      "sourceName": "Hammerschmidt Elementary Calendar",
+      "sourceUrl": "https://wh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-15T06:38:09.071Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "wh-calendar-a11e05e22559",
       "title": "No School- Spring Break",
       "description": null,
@@ -1039,6 +1237,28 @@
       "actionDeadline": null
     },
     {
+      "id": "wh-calendar-a2e8a5062b78",
+      "title": "Spirit Day: WHS Colors",
+      "description": null,
+      "startDate": "2027-04-09",
+      "endDate": "2027-04-09",
+      "allDay": true,
+      "location": null,
+      "schoolIds": [
+        "wh"
+      ],
+      "category": "event",
+      "needsAction": true,
+      "sourceId": "wh-calendar",
+      "sourceName": "Hammerschmidt Elementary Calendar",
+      "sourceUrl": "https://wh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-15T06:38:09.071Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "wh-calendar-f021756cb1d1",
       "title": "Early Release Day",
       "description": null,
@@ -1061,6 +1281,50 @@
       "actionDeadline": null
     },
     {
+      "id": "wh-calendar-573ddc5d7336",
+      "title": "Spirit Day: Wear Green",
+      "description": null,
+      "startDate": "2027-04-19",
+      "endDate": "2027-04-19",
+      "allDay": true,
+      "location": null,
+      "schoolIds": [
+        "wh"
+      ],
+      "category": "event",
+      "needsAction": true,
+      "sourceId": "wh-calendar",
+      "sourceName": "Hammerschmidt Elementary Calendar",
+      "sourceUrl": "https://wh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-15T06:38:09.071Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "wh-calendar-a4bbd10074cd",
+      "title": "Spirit Day: Wear Purple/Yellow",
+      "description": null,
+      "startDate": "2027-04-20",
+      "endDate": "2027-04-20",
+      "allDay": true,
+      "location": null,
+      "schoolIds": [
+        "wh"
+      ],
+      "category": "event",
+      "needsAction": true,
+      "sourceId": "wh-calendar",
+      "sourceName": "Hammerschmidt Elementary Calendar",
+      "sourceUrl": "https://wh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-15T06:38:09.071Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "wh-calendar-bb4485b07ea7",
       "title": "PTA Meeting - LRC",
       "description": "Join with Google Meet: https://meet.google.com/tmf-bhnf-oga\nOr dial: (US) +1 504-613-6681 PIN: 105846264#\nMore phone numbers: https://tel.meet/tmf-bhnf-oga?pin=3658689582426&hs=7\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720",
@@ -1078,6 +1342,72 @@
       "sourceUrl": "https://wh.sd44.org/",
       "sourceType": "ics",
       "importedAt": "2026-09-17T15:31:45.611Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "wh-calendar-cb3c41ea3d9f",
+      "title": "Spirit Day: Wear Blue",
+      "description": null,
+      "startDate": "2027-04-21",
+      "endDate": "2027-04-21",
+      "allDay": true,
+      "location": null,
+      "schoolIds": [
+        "wh"
+      ],
+      "category": "event",
+      "needsAction": true,
+      "sourceId": "wh-calendar",
+      "sourceName": "Hammerschmidt Elementary Calendar",
+      "sourceUrl": "https://wh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-15T06:38:09.071Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "wh-calendar-8cc674c8dc5c",
+      "title": "Spirit Day: Earth Day Shirt",
+      "description": null,
+      "startDate": "2027-04-22",
+      "endDate": "2027-04-22",
+      "allDay": true,
+      "location": null,
+      "schoolIds": [
+        "wh"
+      ],
+      "category": "event",
+      "needsAction": true,
+      "sourceId": "wh-calendar",
+      "sourceName": "Hammerschmidt Elementary Calendar",
+      "sourceUrl": "https://wh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-15T06:38:09.071Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "wh-calendar-9bdd9af09bb0",
+      "title": "Spirit Day: Rainbow/Favorite Color",
+      "description": null,
+      "startDate": "2027-04-23",
+      "endDate": "2027-04-23",
+      "allDay": true,
+      "location": null,
+      "schoolIds": [
+        "wh"
+      ],
+      "category": "event",
+      "needsAction": true,
+      "sourceId": "wh-calendar",
+      "sourceName": "Hammerschmidt Elementary Calendar",
+      "sourceUrl": "https://wh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-15T06:38:09.071Z",
       "manualOverride": false,
       "featured": false,
       "actionDeadline": null
@@ -1166,6 +1496,28 @@
       "sourceUrl": "https://wh.sd44.org/",
       "sourceType": "ics",
       "importedAt": "2026-09-17T15:55:26.864Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "wh-calendar-01c410fcee2e",
+      "title": "Spirit Day: WHS Colors",
+      "description": null,
+      "startDate": "2027-05-07",
+      "endDate": "2027-05-07",
+      "allDay": true,
+      "location": null,
+      "schoolIds": [
+        "wh"
+      ],
+      "category": "event",
+      "needsAction": true,
+      "sourceId": "wh-calendar",
+      "sourceName": "Hammerschmidt Elementary Calendar",
+      "sourceUrl": "https://wh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-15T06:38:09.071Z",
       "manualOverride": false,
       "featured": false,
       "actionDeadline": null
@@ -1276,6 +1628,28 @@
       "sourceUrl": "https://wh.sd44.org/",
       "sourceType": "ics",
       "importedAt": "2026-09-17T15:31:45.611Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "wh-calendar-efa3666c289b",
+      "title": "Spirit Day: Crazy Hair",
+      "description": null,
+      "startDate": "2027-05-21",
+      "endDate": "2027-05-21",
+      "allDay": true,
+      "location": null,
+      "schoolIds": [
+        "wh"
+      ],
+      "category": "event",
+      "needsAction": true,
+      "sourceId": "wh-calendar",
+      "sourceName": "Hammerschmidt Elementary Calendar",
+      "sourceUrl": "https://wh.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-15T06:38:09.071Z",
       "manualOverride": false,
       "featured": false,
       "actionDeadline": null

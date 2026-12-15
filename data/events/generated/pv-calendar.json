@@ -2,7 +2,7 @@
   "sourceId": "pv-calendar",
   "sourceName": "Park View Elementary Calendar",
   "sourceUrl": "https://pv.sd44.org/",
-  "lastChecked": "2026-12-14T00:54:04.013Z",
+  "lastChecked": "2026-12-15T06:38:09.071Z",
   "events": [
     {
       "id": "pv-calendar-80a55eb15ee6",
@@ -753,8 +753,30 @@
       "actionDeadline": null
     },
     {
+      "id": "pv-calendar-1be3c6a0103d",
+      "title": "4th Grade Band Rehearsal",
+      "description": null,
+      "startDate": "2026-12-15T22:00:00.000Z",
+      "endDate": "2026-12-15T23:00:00.000Z",
+      "allDay": false,
+      "location": "Glenn Westlake Middle School, 1514 S Main St, Lombard, IL 60148, USA",
+      "schoolIds": [
+        "pv"
+      ],
+      "category": "performance",
+      "needsAction": false,
+      "sourceId": "pv-calendar",
+      "sourceName": "Park View Elementary Calendar",
+      "sourceUrl": "https://pv.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-15T06:38:09.071Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "pv-calendar-598dc67743d2",
-      "title": "4th Grade Band & Orchestra Rehearsal",
+      "title": "4th Grade Orchestra Rehearsal",
       "description": null,
       "startDate": "2026-12-16T22:00:00.000Z",
       "endDate": "2026-12-16T23:00:00.000Z",

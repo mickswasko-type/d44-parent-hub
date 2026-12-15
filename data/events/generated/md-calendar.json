@@ -2,7 +2,7 @@
   "sourceId": "md-calendar",
   "sourceName": "Madison Elementary Calendar",
   "sourceUrl": "https://md.sd44.org/",
-  "lastChecked": "2026-12-14T00:54:04.013Z",
+  "lastChecked": "2026-12-15T06:38:09.071Z",
   "events": [
     {
       "id": "md-calendar-685e80e26685",
@@ -308,6 +308,50 @@
       "sourceUrl": "https://md.sd44.org/",
       "sourceType": "ics",
       "importedAt": "2026-09-17T15:31:45.611Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "md-calendar-e7d6bff43a99",
+      "title": "Beginning Band Rehearsal - GWMS - Syperek",
+      "description": "All <b>Beginning Band </b>students have after school rehearsal at Westlake from 4-5pm with Ms. Syperek",
+      "startDate": "2026-12-15T22:00:00.000Z",
+      "endDate": "2026-12-15T23:00:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "gw"
+      ],
+      "category": "performance",
+      "needsAction": false,
+      "sourceId": "md-calendar",
+      "sourceName": "Madison Elementary Calendar",
+      "sourceUrl": "https://md.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-15T06:38:09.071Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
+      "id": "md-calendar-6abd18fc3ed0",
+      "title": "Beginning Orchestra Rehearsal - GWMS - Smith",
+      "description": "All <b>Beginning Orchestra </b>students have after school rehearsal at Westlake from 4-5pm with Ms. Smith",
+      "startDate": "2026-12-16T22:00:00.000Z",
+      "endDate": "2026-12-16T23:00:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "gw"
+      ],
+      "category": "performance",
+      "needsAction": false,
+      "sourceId": "md-calendar",
+      "sourceName": "Madison Elementary Calendar",
+      "sourceUrl": "https://md.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-15T06:38:09.071Z",
       "manualOverride": false,
       "featured": false,
       "actionDeadline": null
