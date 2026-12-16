@@ -2,30 +2,8 @@
   "sourceId": "md-calendar",
   "sourceName": "Madison Elementary Calendar",
   "sourceUrl": "https://md.sd44.org/",
-  "lastChecked": "2026-12-15T06:38:09.071Z",
+  "lastChecked": "2026-12-16T04:18:54.877Z",
   "events": [
-    {
-      "id": "md-calendar-685e80e26685",
-      "title": "PTA Book Fair - Science Center (8:30am-1pm)",
-      "description": null,
-      "startDate": "2026-11-16",
-      "endDate": "2026-11-20",
-      "allDay": true,
-      "location": null,
-      "schoolIds": [
-        "md"
-      ],
-      "category": "pta",
-      "needsAction": true,
-      "sourceId": "md-calendar",
-      "sourceName": "Madison Elementary Calendar",
-      "sourceUrl": "https://md.sd44.org/",
-      "sourceType": "ics",
-      "importedAt": "2026-09-17T15:55:26.864Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
     {
       "id": "md-calendar-4377e33589a3",
       "title": "PTA Family Book Fair Shopping - Science Center",
