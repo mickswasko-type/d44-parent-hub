@@ -2,7 +2,7 @@
   "sourceId": "ec-summary",
   "sourceName": "The Schroder Summary, Dec 11 issue",
   "sourceUrl": "https://www.parentsquare.com/feeds/99179916",
-  "lastChecked": "2026-12-17T15:48:52.170Z",
+  "lastChecked": "2026-12-18T15:45:44.707Z",
   "events": [
     {
       "id": "ec-summary-b4d19b12ae37",
@@ -21,7 +21,7 @@
       "sourceName": "The Schroder Summary, Dec 11 issue",
       "sourceUrl": "https://www.parentsquare.com/feeds/99179916",
       "sourceType": "newsletter",
-      "importedAt": "2026-12-17T15:48:52.170Z",
+      "importedAt": "2026-12-18T15:45:44.707Z",
       "manualOverride": false,
       "featured": false,
       "actionDeadline": null

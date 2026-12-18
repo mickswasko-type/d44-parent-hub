@@ -2,30 +2,8 @@
   "sourceId": "d44-district",
   "sourceName": "District 44 Public Calendar",
   "sourceUrl": "https://www.sd44.org/resources/calendars",
-  "lastChecked": "2026-12-17T15:48:48.719Z",
+  "lastChecked": "2026-12-18T15:45:42.089Z",
   "events": [
-    {
-      "id": "d44-district-f51171ef4bc2",
-      "title": "Hammerschmidt PTA Book Fair",
-      "description": null,
-      "startDate": "2026-11-18",
-      "endDate": "2026-11-18",
-      "allDay": true,
-      "location": null,
-      "schoolIds": [
-        "wh"
-      ],
-      "category": "pta",
-      "needsAction": true,
-      "sourceId": "d44-district",
-      "sourceName": "District 44 Public Calendar",
-      "sourceUrl": "https://www.sd44.org/resources/calendars",
-      "sourceType": "ics",
-      "importedAt": "2026-09-17T15:55:26.864Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
     {
       "id": "d44-district-f102e3abdd29",
       "title": "Park View PTA's K-1 Bingo",
