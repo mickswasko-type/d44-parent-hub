@@ -2,52 +2,8 @@
   "sourceId": "pv-calendar",
   "sourceName": "Park View Elementary Calendar",
   "sourceUrl": "https://pv.sd44.org/",
-  "lastChecked": "2026-12-18T15:45:42.089Z",
+  "lastChecked": "2026-12-19T14:59:06.983Z",
   "events": [
-    {
-      "id": "pv-calendar-52ceb556c546",
-      "title": "Panther Success Squad",
-      "description": null,
-      "startDate": "2026-11-18T21:15:00.000Z",
-      "endDate": "2026-11-18T22:35:00.000Z",
-      "allDay": false,
-      "location": null,
-      "schoolIds": [
-        "pv"
-      ],
-      "category": "event",
-      "needsAction": false,
-      "sourceId": "pv-calendar",
-      "sourceName": "Park View Elementary Calendar",
-      "sourceUrl": "https://pv.sd44.org/",
-      "sourceType": "ics",
-      "importedAt": "2026-09-28T17:39:27.415Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
-    {
-      "id": "pv-calendar-681fb0f5cbed",
-      "title": "PTA's K-1 Bingo",
-      "description": null,
-      "startDate": "2026-11-19T00:00:00.000Z",
-      "endDate": "2026-11-19T01:00:00.000Z",
-      "allDay": false,
-      "location": null,
-      "schoolIds": [
-        "pv"
-      ],
-      "category": "pta",
-      "needsAction": false,
-      "sourceId": "pv-calendar",
-      "sourceName": "Park View Elementary Calendar",
-      "sourceUrl": "https://pv.sd44.org/",
-      "sourceType": "ics",
-      "importedAt": "2026-09-17T15:31:45.611Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
     {
       "id": "pv-calendar-42d2ba6c19d4",
       "title": "Panther Success Squad",
@@ -1545,6 +1501,28 @@
       "actionDeadline": null
     },
     {
+      "id": "pv-calendar-b542704af0ca",
+      "title": "PTA's Trivia Night @ Shannon's",
+      "description": null,
+      "startDate": "2027-02-06T01:00:00.000Z",
+      "endDate": "2027-02-06T03:00:00.000Z",
+      "allDay": false,
+      "location": null,
+      "schoolIds": [
+        "pv"
+      ],
+      "category": "pta",
+      "needsAction": false,
+      "sourceId": "pv-calendar",
+      "sourceName": "Park View Elementary Calendar",
+      "sourceUrl": "https://pv.sd44.org/",
+      "sourceType": "ics",
+      "importedAt": "2026-12-19T14:59:06.983Z",
+      "manualOverride": false,
+      "featured": false,
+      "actionDeadline": null
+    },
+    {
       "id": "pv-calendar-fbeee68c3194",
       "title": "Chorus Rehersal",
       "description": null,
@@ -2931,7 +2909,7 @@
       "actionDeadline": null
     },
     {
-      "id": "pv-calendar-75be94a275d1",
+      "id": "pv-calendar-877ef5ea1531",
       "title": "4th Grade Band & Orchestra Rehearsal",
       "description": null,
       "startDate": "2027-04-14T21:00:00.000Z",
@@ -2953,7 +2931,7 @@
       "actionDeadline": null
     },
     {
-      "id": "pv-calendar-877ef5ea1531",
+      "id": "pv-calendar-75be94a275d1",
       "title": "4th Grade Band & Orchestra Rehearsal",
       "description": null,
       "startDate": "2027-04-14T21:00:00.000Z",

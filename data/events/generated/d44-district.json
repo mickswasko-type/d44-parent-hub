@@ -2,30 +2,8 @@
   "sourceId": "d44-district",
   "sourceName": "District 44 Public Calendar",
   "sourceUrl": "https://www.sd44.org/resources/calendars",
-  "lastChecked": "2026-12-18T15:45:42.089Z",
+  "lastChecked": "2026-12-19T14:59:06.983Z",
   "events": [
-    {
-      "id": "d44-district-f102e3abdd29",
-      "title": "Park View PTA's K-1 Bingo",
-      "description": null,
-      "startDate": "2026-11-19T00:00:00.000Z",
-      "endDate": "2026-11-19T01:30:00.000Z",
-      "allDay": false,
-      "location": null,
-      "schoolIds": [
-        "pv"
-      ],
-      "category": "pta",
-      "needsAction": false,
-      "sourceId": "d44-district",
-      "sourceName": "District 44 Public Calendar",
-      "sourceUrl": "https://www.sd44.org/resources/calendars",
-      "sourceType": "ics",
-      "importedAt": "2026-09-23T00:24:21.371Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
     {
       "id": "d44-district-5adcfd08cd70",
       "title": "Park View PTA Meeting",

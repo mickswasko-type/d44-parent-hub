@@ -2,29 +2,6 @@
   "sourceId": "ec-summary",
   "sourceName": "The Schroder Summary, Dec 11 issue",
   "sourceUrl": "https://www.parentsquare.com/feeds/99179916",
-  "lastChecked": "2026-12-18T15:45:44.707Z",
-  "events": [
-    {
-      "id": "ec-summary-b4d19b12ae37",
-      "title": "Pajama Day 💤",
-      "description": null,
-      "startDate": "2026-12-18",
-      "endDate": "2026-12-18",
-      "allDay": true,
-      "location": null,
-      "schoolIds": [
-        "ec"
-      ],
-      "category": "event",
-      "needsAction": true,
-      "sourceId": "ec-summary",
-      "sourceName": "The Schroder Summary, Dec 11 issue",
-      "sourceUrl": "https://www.parentsquare.com/feeds/99179916",
-      "sourceType": "newsletter",
-      "importedAt": "2026-12-18T15:45:44.707Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    }
-  ]
+  "lastChecked": "2026-12-19T14:59:09.722Z",
+  "events": []
 }
