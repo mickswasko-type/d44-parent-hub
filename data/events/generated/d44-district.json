@@ -2,30 +2,8 @@
   "sourceId": "d44-district",
   "sourceName": "District 44 Public Calendar",
   "sourceUrl": "https://www.sd44.org/resources/calendars",
-  "lastChecked": "2026-12-19T14:59:06.983Z",
+  "lastChecked": "2026-12-20T15:14:57.820Z",
   "events": [
-    {
-      "id": "d44-district-5adcfd08cd70",
-      "title": "Park View PTA Meeting",
-      "description": null,
-      "startDate": "2026-11-20T01:00:00.000Z",
-      "endDate": "2026-11-20T02:00:00.000Z",
-      "allDay": false,
-      "location": "Park View Elementary School, 341 N Elizabeth St, Lombard",
-      "schoolIds": [
-        "pv"
-      ],
-      "category": "pta",
-      "needsAction": false,
-      "sourceId": "d44-district",
-      "sourceName": "District 44 Public Calendar",
-      "sourceUrl": "https://www.sd44.org/resources/calendars",
-      "sourceType": "ics",
-      "importedAt": "2026-09-23T00:24:21.371Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
     {
       "id": "d44-district-a38d8d015905",
       "title": "No School-Conferences",
