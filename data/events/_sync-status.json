@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-21T18:57:11.924Z",
+  "ranAt": "2026-12-22T16:45:48.035Z",
   "statuses": [
     {
       "sourceId": "d44-district",
@@ -7,7 +7,7 @@
       "ok": true,
       "empty": false,
       "eventCount": 150,
-      "lastChecked": "2026-12-21T18:57:11.924Z",
+      "lastChecked": "2026-12-22T16:45:48.035Z",
       "error": null,
       "servingStaleData": false
     },
@@ -17,7 +17,7 @@
       "ok": true,
       "empty": false,
       "eventCount": 90,
-      "lastChecked": "2026-12-21T18:57:11.924Z",
+      "lastChecked": "2026-12-22T16:45:48.035Z",
       "error": null,
       "servingStaleData": false
     },
@@ -27,7 +27,7 @@
       "ok": true,
       "empty": true,
       "eventCount": 0,
-      "lastChecked": "2026-12-21T18:57:11.924Z",
+      "lastChecked": "2026-12-22T16:45:48.035Z",
       "error": null,
       "servingStaleData": false
     },
@@ -37,7 +37,7 @@
       "ok": true,
       "empty": false,
       "eventCount": 85,
-      "lastChecked": "2026-12-21T18:57:11.924Z",
+      "lastChecked": "2026-12-22T16:45:48.035Z",
       "error": null,
       "servingStaleData": false
     },
@@ -47,7 +47,7 @@
       "ok": true,
       "empty": false,
       "eventCount": 13,
-      "lastChecked": "2026-12-21T18:57:11.924Z",
+      "lastChecked": "2026-12-22T16:45:48.035Z",
       "error": null,
       "servingStaleData": false
     },
@@ -57,7 +57,7 @@
       "ok": true,
       "empty": false,
       "eventCount": 76,
-      "lastChecked": "2026-12-21T18:57:11.924Z",
+      "lastChecked": "2026-12-22T16:45:48.035Z",
       "error": null,
       "servingStaleData": false
     },
@@ -67,7 +67,7 @@
       "ok": true,
       "empty": false,
       "eventCount": 234,
-      "lastChecked": "2026-12-21T18:57:11.924Z",
+      "lastChecked": "2026-12-22T16:45:48.035Z",
       "error": null,
       "servingStaleData": false
     },
@@ -77,7 +77,7 @@
       "ok": true,
       "empty": false,
       "eventCount": 158,
-      "lastChecked": "2026-12-21T18:57:11.924Z",
+      "lastChecked": "2026-12-22T16:45:48.035Z",
       "error": null,
       "servingStaleData": false
     },
@@ -87,7 +87,7 @@
       "ok": true,
       "empty": false,
       "eventCount": 163,
-      "lastChecked": "2026-12-21T18:57:11.924Z",
+      "lastChecked": "2026-12-22T16:45:48.035Z",
       "error": null,
       "servingStaleData": false
     }
