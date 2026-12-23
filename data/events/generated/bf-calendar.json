@@ -2,30 +2,8 @@
   "sourceId": "bf-calendar",
   "sourceName": "Butterfield Elementary Calendar",
   "sourceUrl": "https://bf.sd44.org/",
-  "lastChecked": "2026-12-22T16:45:48.035Z",
+  "lastChecked": "2026-12-23T16:38:01.728Z",
   "events": [
-    {
-      "id": "bf-calendar-277beb890ee1",
-      "title": "No School - Conferences (1-4pm/5:30-8pm)",
-      "description": null,
-      "startDate": "2026-11-23",
-      "endDate": "2026-11-23",
-      "allDay": true,
-      "location": null,
-      "schoolIds": [
-        "bf"
-      ],
-      "category": "no-school",
-      "needsAction": true,
-      "sourceId": "bf-calendar",
-      "sourceName": "Butterfield Elementary Calendar",
-      "sourceUrl": "https://bf.sd44.org/",
-      "sourceType": "ics",
-      "importedAt": "2026-09-17T15:55:26.864Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
     {
       "id": "bf-calendar-48ecfc0ea8ba",
       "title": "No School - Conferences (1-4pm/5:30-8pm)",

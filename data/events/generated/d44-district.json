@@ -2,30 +2,8 @@
   "sourceId": "d44-district",
   "sourceName": "District 44 Public Calendar",
   "sourceUrl": "https://www.sd44.org/resources/calendars",
-  "lastChecked": "2026-12-22T16:45:48.035Z",
+  "lastChecked": "2026-12-23T16:38:01.728Z",
   "events": [
-    {
-      "id": "d44-district-a38d8d015905",
-      "title": "No School-Conferences",
-      "description": null,
-      "startDate": "2026-11-23",
-      "endDate": "2026-11-23",
-      "allDay": true,
-      "location": null,
-      "schoolIds": [
-        "district"
-      ],
-      "category": "no-school",
-      "needsAction": true,
-      "sourceId": "d44-district",
-      "sourceName": "District 44 Public Calendar",
-      "sourceUrl": "https://www.sd44.org/resources/calendars",
-      "sourceType": "ics",
-      "importedAt": "2026-09-17T15:55:26.864Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
     {
       "id": "d44-district-46cc56e52306",
       "title": "No School-Conferences",
