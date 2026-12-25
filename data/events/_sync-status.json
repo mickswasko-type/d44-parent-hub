@@ -1,13 +1,13 @@
 {
-  "ranAt": "2026-12-24T16:29:54.258Z",
+  "ranAt": "2026-12-25T16:35:15.966Z",
   "statuses": [
     {
       "sourceId": "d44-district",
       "sourceName": "District 44 Public Calendar",
       "ok": true,
       "empty": false,
-      "eventCount": 148,
-      "lastChecked": "2026-12-24T16:29:54.258Z",
+      "eventCount": 147,
+      "lastChecked": "2026-12-25T16:35:15.966Z",
       "error": null,
       "servingStaleData": false
     },
@@ -16,8 +16,8 @@
       "sourceName": "Butterfield Elementary Calendar",
       "ok": true,
       "empty": false,
-      "eventCount": 88,
-      "lastChecked": "2026-12-24T16:29:54.258Z",
+      "eventCount": 87,
+      "lastChecked": "2026-12-25T16:35:15.966Z",
       "error": null,
       "servingStaleData": false
     },
@@ -27,7 +27,7 @@
       "ok": true,
       "empty": true,
       "eventCount": 0,
-      "lastChecked": "2026-12-24T16:29:54.258Z",
+      "lastChecked": "2026-12-25T16:35:15.966Z",
       "error": null,
       "servingStaleData": false
     },
@@ -36,8 +36,8 @@
       "sourceName": "Hammerschmidt Elementary Calendar",
       "ok": true,
       "empty": false,
-      "eventCount": 83,
-      "lastChecked": "2026-12-24T16:29:54.258Z",
+      "eventCount": 82,
+      "lastChecked": "2026-12-25T16:35:15.966Z",
       "error": null,
       "servingStaleData": false
     },
@@ -46,8 +46,8 @@
       "sourceName": "John Schroder Early Childhood Center Calendar",
       "ok": true,
       "empty": false,
-      "eventCount": 11,
-      "lastChecked": "2026-12-24T16:29:54.258Z",
+      "eventCount": 10,
+      "lastChecked": "2026-12-25T16:35:15.966Z",
       "error": null,
       "servingStaleData": false
     },
@@ -56,8 +56,8 @@
       "sourceName": "Madison Elementary Calendar",
       "ok": true,
       "empty": false,
-      "eventCount": 74,
-      "lastChecked": "2026-12-24T16:29:54.258Z",
+      "eventCount": 73,
+      "lastChecked": "2026-12-25T16:35:15.966Z",
       "error": null,
       "servingStaleData": false
     },
@@ -66,8 +66,8 @@
       "sourceName": "Manor Hill Elementary Public Events",
       "ok": true,
       "empty": false,
-      "eventCount": 229,
-      "lastChecked": "2026-12-24T16:29:54.258Z",
+      "eventCount": 226,
+      "lastChecked": "2026-12-25T16:35:15.966Z",
       "error": null,
       "servingStaleData": false
     },
@@ -76,8 +76,8 @@
       "sourceName": "Park View Elementary Calendar",
       "ok": true,
       "empty": false,
-      "eventCount": 156,
-      "lastChecked": "2026-12-24T16:29:54.258Z",
+      "eventCount": 154,
+      "lastChecked": "2026-12-25T16:35:15.966Z",
       "error": null,
       "servingStaleData": false
     },
@@ -86,8 +86,8 @@
       "sourceName": "Pleasant Lane Elementary Public Events",
       "ok": true,
       "empty": false,
-      "eventCount": 161,
-      "lastChecked": "2026-12-24T16:29:54.258Z",
+      "eventCount": 160,
+      "lastChecked": "2026-12-25T16:35:15.966Z",
       "error": null,
       "servingStaleData": false
     }
