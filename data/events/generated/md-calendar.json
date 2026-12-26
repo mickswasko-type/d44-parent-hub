@@ -2,30 +2,8 @@
   "sourceId": "md-calendar",
   "sourceName": "Madison Elementary Calendar",
   "sourceUrl": "https://md.sd44.org/",
-  "lastChecked": "2026-12-25T16:35:15.966Z",
+  "lastChecked": "2026-12-26T15:42:07.358Z",
   "events": [
-    {
-      "id": "md-calendar-d699d7bbffee",
-      "title": "NO SCHOOL - Thanksgiving Day",
-      "description": null,
-      "startDate": "2026-11-26",
-      "endDate": "2026-11-26",
-      "allDay": true,
-      "location": null,
-      "schoolIds": [
-        "md"
-      ],
-      "category": "no-school",
-      "needsAction": false,
-      "sourceId": "md-calendar",
-      "sourceName": "Madison Elementary Calendar",
-      "sourceUrl": "https://md.sd44.org/",
-      "sourceType": "ics",
-      "importedAt": "2026-09-17T15:55:26.864Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
     {
       "id": "md-calendar-5ea6852c02d4",
       "title": "NO SCHOOL - Non-Attendance Day",
