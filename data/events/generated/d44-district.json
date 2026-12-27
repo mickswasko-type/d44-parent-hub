@@ -2,30 +2,8 @@
   "sourceId": "d44-district",
   "sourceName": "District 44 Public Calendar",
   "sourceUrl": "https://www.sd44.org/resources/calendars",
-  "lastChecked": "2026-12-26T15:42:07.358Z",
+  "lastChecked": "2026-12-27T16:10:30.646Z",
   "events": [
-    {
-      "id": "d44-district-46ef6c08ea32",
-      "title": "No School-Non-Attendance Day",
-      "description": null,
-      "startDate": "2026-11-27",
-      "endDate": "2026-11-27",
-      "allDay": true,
-      "location": null,
-      "schoolIds": [
-        "district"
-      ],
-      "category": "no-school",
-      "needsAction": false,
-      "sourceId": "d44-district",
-      "sourceName": "District 44 Public Calendar",
-      "sourceUrl": "https://www.sd44.org/resources/calendars",
-      "sourceType": "ics",
-      "importedAt": "2026-09-17T15:55:26.864Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
     {
       "id": "d44-district-3c6fcfa8a2c1",
       "title": "Classes Resume",
