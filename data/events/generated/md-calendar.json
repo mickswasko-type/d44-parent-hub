@@ -2,30 +2,8 @@
   "sourceId": "md-calendar",
   "sourceName": "Madison Elementary Calendar",
   "sourceUrl": "https://md.sd44.org/",
-  "lastChecked": "2026-12-29T17:15:37.040Z",
+  "lastChecked": "2026-12-30T19:12:44.762Z",
   "events": [
-    {
-      "id": "md-calendar-332bf0225855",
-      "title": "Classes Resume",
-      "description": null,
-      "startDate": "2026-11-30",
-      "endDate": "2026-11-30",
-      "allDay": true,
-      "location": null,
-      "schoolIds": [
-        "md"
-      ],
-      "category": "event",
-      "needsAction": false,
-      "sourceId": "md-calendar",
-      "sourceName": "Madison Elementary Calendar",
-      "sourceUrl": "https://md.sd44.org/",
-      "sourceType": "ics",
-      "importedAt": "2026-09-17T15:55:26.864Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
     {
       "id": "md-calendar-ed36107a6c7b",
       "title": "PTA Meeting - LRC",

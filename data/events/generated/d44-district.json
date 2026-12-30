@@ -2,52 +2,8 @@
   "sourceId": "d44-district",
   "sourceName": "District 44 Public Calendar",
   "sourceUrl": "https://www.sd44.org/resources/calendars",
-  "lastChecked": "2026-12-29T17:15:37.040Z",
+  "lastChecked": "2026-12-30T19:12:44.762Z",
   "events": [
-    {
-      "id": "d44-district-3c6fcfa8a2c1",
-      "title": "Classes Resume",
-      "description": null,
-      "startDate": "2026-11-30",
-      "endDate": "2026-11-30",
-      "allDay": true,
-      "location": null,
-      "schoolIds": [
-        "district"
-      ],
-      "category": "event",
-      "needsAction": false,
-      "sourceId": "d44-district",
-      "sourceName": "District 44 Public Calendar",
-      "sourceUrl": "https://www.sd44.org/resources/calendars",
-      "sourceType": "ics",
-      "importedAt": "2026-09-17T15:55:26.864Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
-    {
-      "id": "d44-district-e2da466526f7",
-      "title": "Park View PTA's Book Fair",
-      "description": null,
-      "startDate": "2026-11-30",
-      "endDate": "2026-12-04",
-      "allDay": true,
-      "location": null,
-      "schoolIds": [
-        "pv"
-      ],
-      "category": "pta",
-      "needsAction": true,
-      "sourceId": "d44-district",
-      "sourceName": "District 44 Public Calendar",
-      "sourceUrl": "https://www.sd44.org/resources/calendars",
-      "sourceType": "ics",
-      "importedAt": "2026-09-23T00:24:21.371Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
     {
       "id": "d44-district-33ca7238ce96",
       "title": "6 th grade Band, Orchestra, and Choir Winter Concert",
