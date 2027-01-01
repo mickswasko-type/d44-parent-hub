@@ -2,74 +2,8 @@
   "sourceId": "pv-calendar",
   "sourceName": "Park View Elementary Calendar",
   "sourceUrl": "https://pv.sd44.org/",
-  "lastChecked": "2026-12-31T17:12:01.097Z",
+  "lastChecked": "2027-01-01T17:24:40.849Z",
   "events": [
-    {
-      "id": "pv-calendar-453a3cbc8e51",
-      "title": "Panther Success Squad",
-      "description": null,
-      "startDate": "2026-12-01T21:15:00.000Z",
-      "endDate": "2026-12-01T22:35:00.000Z",
-      "allDay": false,
-      "location": null,
-      "schoolIds": [
-        "pv"
-      ],
-      "category": "event",
-      "needsAction": false,
-      "sourceId": "pv-calendar",
-      "sourceName": "Park View Elementary Calendar",
-      "sourceUrl": "https://pv.sd44.org/",
-      "sourceType": "ics",
-      "importedAt": "2026-09-28T17:39:27.415Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
-    {
-      "id": "pv-calendar-f09bef78cb8f",
-      "title": "4th Grade Band & Orchestra Rehearsal",
-      "description": null,
-      "startDate": "2026-12-01T22:00:00.000Z",
-      "endDate": "2026-12-01T23:00:00.000Z",
-      "allDay": false,
-      "location": "Glenn Westlake Middle School, 1514 S Main St, Lombard, IL 60148, USA",
-      "schoolIds": [
-        "pv"
-      ],
-      "category": "performance",
-      "needsAction": false,
-      "sourceId": "pv-calendar",
-      "sourceName": "Park View Elementary Calendar",
-      "sourceUrl": "https://pv.sd44.org/",
-      "sourceType": "ics",
-      "importedAt": "2026-09-17T15:31:45.611Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
-    {
-      "id": "pv-calendar-5af00f65fb3f",
-      "title": "Book Fair - Preview Day",
-      "description": null,
-      "startDate": "2026-12-02",
-      "endDate": "2026-12-02",
-      "allDay": true,
-      "location": null,
-      "schoolIds": [
-        "pv"
-      ],
-      "category": "event",
-      "needsAction": true,
-      "sourceId": "pv-calendar",
-      "sourceName": "Park View Elementary Calendar",
-      "sourceUrl": "https://pv.sd44.org/",
-      "sourceType": "ics",
-      "importedAt": "2026-11-17T18:34:01.599Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
     {
       "id": "pv-calendar-3f0ea1251859",
       "title": "Panther Success Squad",

@@ -2,52 +2,8 @@
   "sourceId": "pl-calendar",
   "sourceName": "Pleasant Lane Elementary Public Events",
   "sourceUrl": "https://pl.sd44.org/",
-  "lastChecked": "2026-12-31T17:12:01.097Z",
+  "lastChecked": "2027-01-01T17:24:40.849Z",
   "events": [
-    {
-      "id": "pl-calendar-8713d72e40bd",
-      "title": "4th Grade Band & Orchestra Rehearsal",
-      "description": null,
-      "startDate": "2026-12-01T22:00:00.000Z",
-      "endDate": "2026-12-01T23:00:00.000Z",
-      "allDay": false,
-      "location": "Glenn Westlake Middle School, 1514 S Main St, Lombard, IL 60148, USA",
-      "schoolIds": [
-        "pl"
-      ],
-      "category": "performance",
-      "needsAction": false,
-      "sourceId": "pl-calendar",
-      "sourceName": "Pleasant Lane Elementary Public Events",
-      "sourceUrl": "https://pl.sd44.org/",
-      "sourceType": "ics",
-      "importedAt": "2026-09-17T15:31:45.611Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
-    {
-      "id": "pl-calendar-0f1ef9de0f77",
-      "title": "Walkers & Talkers Plus",
-      "description": "Meet at door 5 at 7:45 am and start walking at 7:50 am.",
-      "startDate": "2026-12-02T13:45:00.000Z",
-      "endDate": "2026-12-02T14:15:00.000Z",
-      "allDay": false,
-      "location": "Large Gym",
-      "schoolIds": [
-        "pl"
-      ],
-      "category": "event",
-      "needsAction": false,
-      "sourceId": "pl-calendar",
-      "sourceName": "Pleasant Lane Elementary Public Events",
-      "sourceUrl": "https://pl.sd44.org/",
-      "sourceType": "ics",
-      "importedAt": "2026-09-17T15:31:45.611Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
     {
       "id": "pl-calendar-4c3b744c6d54",
       "title": "Power Hour",
