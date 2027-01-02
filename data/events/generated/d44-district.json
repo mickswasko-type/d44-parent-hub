@@ -2,30 +2,8 @@
   "sourceId": "d44-district",
   "sourceName": "District 44 Public Calendar",
   "sourceUrl": "https://www.sd44.org/resources/calendars",
-  "lastChecked": "2027-01-01T17:24:40.849Z",
+  "lastChecked": "2027-01-02T16:16:13.317Z",
   "events": [
-    {
-      "id": "d44-district-33ca7238ce96",
-      "title": "6 th grade Band, Orchestra, and Choir Winter Concert",
-      "description": null,
-      "startDate": "2026-12-03T01:00:00.000Z",
-      "endDate": "2026-12-03T02:30:00.000Z",
-      "allDay": false,
-      "location": "Glenn Westlake Middle School, 1514 S Main St, Lombard",
-      "schoolIds": [
-        "district"
-      ],
-      "category": "performance",
-      "needsAction": false,
-      "sourceId": "d44-district",
-      "sourceName": "District 44 Public Calendar",
-      "sourceUrl": "https://www.sd44.org/resources/calendars",
-      "sourceType": "ics",
-      "importedAt": "2026-09-17T15:31:45.611Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
     {
       "id": "d44-district-cb5ac4ad8d7c",
       "title": "Madison PTA Meeting",

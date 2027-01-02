@@ -2,74 +2,8 @@
   "sourceId": "mh-calendar",
   "sourceName": "Manor Hill Elementary Public Events",
   "sourceUrl": "https://mh.sd44.org/",
-  "lastChecked": "2027-01-01T17:24:40.849Z",
+  "lastChecked": "2027-01-02T16:16:13.317Z",
   "events": [
-    {
-      "id": "mh-calendar-1bc3c511fe55",
-      "title": "Chess & Checkers Club-  3rd/4th & 5th",
-      "description": null,
-      "startDate": "2026-12-02T17:25:00.000Z",
-      "endDate": "2026-12-02T17:55:00.000Z",
-      "allDay": false,
-      "location": "LRC",
-      "schoolIds": [
-        "mh"
-      ],
-      "category": "event",
-      "needsAction": false,
-      "sourceId": "mh-calendar",
-      "sourceName": "Manor Hill Elementary Public Events",
-      "sourceUrl": "https://mh.sd44.org/",
-      "sourceType": "ics",
-      "importedAt": "2026-10-17T12:58:29.499Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
-    {
-      "id": "mh-calendar-6a5cbe35efd4",
-      "title": "Recess Arts and Crafts",
-      "description": null,
-      "startDate": "2026-12-02T17:30:00.000Z",
-      "endDate": "2026-12-02T17:55:00.000Z",
-      "allDay": false,
-      "location": "Sheehan's room",
-      "schoolIds": [
-        "mh"
-      ],
-      "category": "holiday",
-      "needsAction": false,
-      "sourceId": "mh-calendar",
-      "sourceName": "Manor Hill Elementary Public Events",
-      "sourceUrl": "https://mh.sd44.org/",
-      "sourceType": "ics",
-      "importedAt": "2026-10-22T14:31:00.937Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
-    {
-      "id": "mh-calendar-15e7b2bc0b15",
-      "title": "Game On Round#3, Grades 1-5",
-      "description": "Students can play individual games. Students will play team/groups games",
-      "startDate": "2026-12-03T13:45:00.000Z",
-      "endDate": "2026-12-03T14:15:00.000Z",
-      "allDay": false,
-      "location": null,
-      "schoolIds": [
-        "mh"
-      ],
-      "category": "event",
-      "needsAction": false,
-      "sourceId": "mh-calendar",
-      "sourceName": "Manor Hill Elementary Public Events",
-      "sourceUrl": "https://mh.sd44.org/",
-      "sourceType": "ics",
-      "importedAt": "2026-10-22T14:31:00.937Z",
-      "manualOverride": false,
-      "featured": false,
-      "actionDeadline": null
-    },
     {
       "id": "mh-calendar-3e2280b46ef6",
       "title": "Open Gym Basketball 4-5 boys",

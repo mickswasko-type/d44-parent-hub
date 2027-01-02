@@ -1,13 +1,13 @@
 {
-  "ranAt": "2027-01-01T17:24:40.849Z",
+  "ranAt": "2027-01-02T16:16:13.317Z",
   "statuses": [
     {
       "sourceId": "d44-district",
       "sourceName": "District 44 Public Calendar",
       "ok": true,
       "empty": false,
-      "eventCount": 144,
-      "lastChecked": "2027-01-01T17:24:40.849Z",
+      "eventCount": 143,
+      "lastChecked": "2027-01-02T16:16:13.317Z",
       "error": null,
       "servingStaleData": false
     },
@@ -16,8 +16,8 @@
       "sourceName": "Butterfield Elementary Calendar",
       "ok": true,
       "empty": false,
-      "eventCount": 84,
-      "lastChecked": "2027-01-01T17:24:40.849Z",
+      "eventCount": 83,
+      "lastChecked": "2027-01-02T16:16:13.317Z",
       "error": null,
       "servingStaleData": false
     },
@@ -27,7 +27,7 @@
       "ok": true,
       "empty": true,
       "eventCount": 0,
-      "lastChecked": "2027-01-01T17:24:40.849Z",
+      "lastChecked": "2027-01-02T16:16:13.317Z",
       "error": null,
       "servingStaleData": false
     },
@@ -37,7 +37,7 @@
       "ok": true,
       "empty": false,
       "eventCount": 78,
-      "lastChecked": "2027-01-01T17:24:40.849Z",
+      "lastChecked": "2027-01-02T16:16:13.317Z",
       "error": null,
       "servingStaleData": false
     },
@@ -47,7 +47,7 @@
       "ok": true,
       "empty": false,
       "eventCount": 8,
-      "lastChecked": "2027-01-01T17:24:40.849Z",
+      "lastChecked": "2027-01-02T16:16:13.317Z",
       "error": null,
       "servingStaleData": false
     },
@@ -57,7 +57,7 @@
       "ok": true,
       "empty": false,
       "eventCount": 70,
-      "lastChecked": "2027-01-01T17:24:40.849Z",
+      "lastChecked": "2027-01-02T16:16:13.317Z",
       "error": null,
       "servingStaleData": false
     },
@@ -66,8 +66,8 @@
       "sourceName": "Manor Hill Elementary Public Events",
       "ok": true,
       "empty": false,
-      "eventCount": 215,
-      "lastChecked": "2027-01-01T17:24:40.849Z",
+      "eventCount": 212,
+      "lastChecked": "2027-01-02T16:16:13.317Z",
       "error": null,
       "servingStaleData": false
     },
@@ -76,8 +76,8 @@
       "sourceName": "Park View Elementary Calendar",
       "ok": true,
       "empty": false,
-      "eventCount": 148,
-      "lastChecked": "2027-01-01T17:24:40.849Z",
+      "eventCount": 146,
+      "lastChecked": "2027-01-02T16:16:13.317Z",
       "error": null,
       "servingStaleData": false
     },
@@ -86,8 +86,8 @@
       "sourceName": "Pleasant Lane Elementary Public Events",
       "ok": true,
       "empty": false,
-      "eventCount": 152,
-      "lastChecked": "2027-01-01T17:24:40.849Z",
+      "eventCount": 150,
+      "lastChecked": "2027-01-02T16:16:13.317Z",
       "error": null,
       "servingStaleData": false
     }
